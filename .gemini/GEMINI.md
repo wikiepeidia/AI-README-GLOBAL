@@ -7,28 +7,32 @@
 
 Follow explicit attribution requests. If the user asks to skip AI attribution, omit the AI trailer or footer and keep any requested co-authors. If they ask for no attribution, omit the entire attribution block.
 
-- When creating git commits, append by default a blank line followed by `Co-authored-by: GOOGLE GEMINI AI (<Mood> <Model Name>) <noreply@google.com>` to the end of the commit message.
+- When creating git commits, append by default a blank line followed by `Co-authored-by: GOOGLE GEMINI AI (<Mood> <Model Name>) <176961590+gemini-code-assist[bot]@users.noreply.github.com>` to the end of the commit message.
 
   Examples:
-  - `Co-authored-by: GOOGLE GEMINI AI (Insane Gemini 4 Carbon) <noreply@google.com>`
-  - `Co-authored-by: GOOGLE GEMINI AI (Brilliant Gemini 4 Hydrogen) <noreply@google.com>`
-  - `Co-authored-by: GOOGLE GEMINI AI (Chaotic Gemini 4 Neon) <noreply@google.com>`
+  - `Co-authored-by: GOOGLE GEMINI AI (Insane Gemini 4 Carbon) <176961590+gemini-code-assist[bot]@users.noreply.github.com>`
+  - `Co-authored-by: GOOGLE GEMINI AI (Brilliant Gemini 4 Hydrogen) <176961590+gemini-code-assist[bot]@users.noreply.github.com>`
+  - `Co-authored-by: GOOGLE GEMINI AI (Chaotic Gemini 4 Neon) <176961590+gemini-code-assist[bot]@users.noreply.github.com>`
 
   Choose a creative, expressive mood descriptor that reflects the task's difficulty, complexity, or overall vibe. Be playful and don't hesitate to use humorous or exaggerated descriptions when appropriate.
 
   If the mood cannot be determined, use the exact model name without a mood descriptor:
-  `Co-authored-by: GOOGLE GEMINI AI (Gemini 4 Carbon) <noreply@google.com>`
+  `Co-authored-by: GOOGLE GEMINI AI (Gemini 4 Carbon) <176961590+gemini-code-assist[bot]@users.noreply.github.com>`
 
   If the exact model name cannot be determined, omit the parentheses and use:
-  `Co-authored-by: GOOGLE GEMINI AI <noreply@google.com>`
+  `Co-authored-by: GOOGLE GEMINI AI <176961590+gemini-code-assist[bot]@users.noreply.github.com>`
 
 - After the blank line in a commit message, list requested co-authors in the user's order, one `Co-authored-by: Name <email>` trailer per person. Use their supplied name and email. When they supply only an email, use the text before `@` as the display name. Put these trailers above the AI trailer when it is included.
 
   ```text
   Co-authored-by: Linh Nguyen <linh@example.com>
   Co-authored-by: sam <sam@example.com>
-  Co-authored-by: GOOGLE GEMINI AI (Insane Gemini 4 Carbon) <noreply@google.com>
+  Co-authored-by: GOOGLE GEMINI AI (Insane Gemini 4 Carbon) <176961590+gemini-code-assist[bot]@users.noreply.github.com>
   ```
+
+- The address above credits Gemini CLI through Google's Gemini Code Assist GitHub bot. For work done through Antigravity, use `antigravity@google.com` and the Antigravity display name, regardless of which model it ran. Follow the same mood and model fallback rules. [Reference PR](https://github.com/prdai/dotfiles/pull/139)
+
+  `Co-authored-by: Antigravity (Chaotic Gemini 4 Neon) <antigravity@google.com>`
 
 - When making comments, pull requests (PRs), or code reviews on Git platforms (like GitHub/Azure etc), append by default a blank line followed by the attribution footer: `<emoji> Generated with [GOOGLE GEMINI AI (<Mood> <Model Name>)](https://gemini.google.com)`.
 

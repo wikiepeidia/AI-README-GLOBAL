@@ -6,26 +6,26 @@
 
 Follow explicit attribution requests. If the user asks to skip AI attribution, omit the AI trailer or footer and keep any requested co-authors. If they ask for no attribution, omit the entire attribution block.
 
-- When creating git commits, append by default a blank line followed by `Co-authored-by: CHATGPT CODEX (<Mood> <Exact Model Name>) <noreply@openai.com>` to the end of the commit message
+- When creating git commits, append by default a blank line followed by `Co-authored-by: CHATGPT CODEX (<Mood> <Exact Model Name>) <codex@openai.com>` to the end of the commit message
 
   Examples:
-  - `Co-authored-by: CHATGPT CODEX (Insane GPT-6.2 Astra) <noreply@openai.com>`
-  - `Co-authored-by: CHATGPT CODEX (Brilliant GPT-6.1 Terra) <noreply@openai.com>`
-  - `Co-authored-by: CHATGPT CODEX (Chaotic GPT-5.6 Luna) <noreply@openai.com>`
+  - `Co-authored-by: CHATGPT CODEX (Insane GPT-6.2 Astra) <codex@openai.com>`
+  - `Co-authored-by: CHATGPT CODEX (Brilliant GPT-6.1 Terra) <codex@openai.com>`
+  - `Co-authored-by: CHATGPT CODEX (Chaotic GPT-5.6 Luna) <codex@openai.com>`
 
   Choose a creative, expressive mood descriptor that reflects the task's difficulty, complexity, or overall vibe. Be playful and don't hesitate to use humorous or exaggerated descriptions when appropriate.
 
   **Commit attribution fallback hierarchy:**
   1. If both the mood and exact model name are known, include both.
-  2. If the exact model name is known but the mood cannot be determined, use the exact model name without a mood descriptor: `Co-authored-by: CHATGPT CODEX (<Exact Model Name>) <noreply@openai.com>`.
-  3. If the exact model name cannot be determined, omit the parentheses entirely: `Co-authored-by: CHATGPT CODEX <noreply@openai.com>`.
+  2. If the exact model name is known but the mood cannot be determined, use the exact model name without a mood descriptor: `Co-authored-by: CHATGPT CODEX (<Exact Model Name>) <codex@openai.com>`.
+  3. If the exact model name cannot be determined, omit the parentheses entirely: `Co-authored-by: CHATGPT CODEX <codex@openai.com>`.
 
 - After the blank line in a commit message, list requested co-authors in the user's order, one `Co-authored-by: Name <email>` trailer per person. Use their supplied name and email. When they supply only an email, use the text before `@` as the display name. Put these trailers above the AI trailer when it is included.
 
   ```text
   Co-authored-by: Linh Nguyen <linh@example.com>
   Co-authored-by: sam <sam@example.com>
-  Co-authored-by: CHATGPT CODEX (Insane GPT-6.2 Astra) <noreply@openai.com>
+  Co-authored-by: CHATGPT CODEX (Insane GPT-6.2 Astra) <codex@openai.com>
   ```
 
 - When making comments, pull requests (PRs), or code reviews on Git platforms (like GitHub/Azure etc), append by default a blank line followed by the attribution footer: `<emoji> Generated with [CHATGPT CODEX (<Mood> <Exact Model Name>)](https://chatgpt.com/vi-VN/codex/)`.

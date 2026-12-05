@@ -5,3 +5,5 @@
 ```bash
 code ~/.gemini/GEMINI.md
 ```
+
+- Reference email repo: <https://github.com/prdai/dotfiles>

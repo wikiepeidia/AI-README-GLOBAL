@@ -7,27 +7,27 @@
 
 Follow explicit attribution requests. If the user asks to skip AI attribution, omit the AI trailer or footer and keep any requested co-authors. If they ask for no attribution, omit the entire attribution block.
 
-- When creating git commits, append by default a blank line followed by `Co-authored-by: OPENCODE AI (<Mood> <Model Name>) <noreply@opencode.ai>` to the end of the commit message.
+- When creating git commits, append by default a blank line followed by `Co-authored-by: OPENCODE AI (<Mood> <Model Name>) <219766164+opencode-agent[bot]@users.noreply.github.com>` to the end of the commit message.
 
   Examples:
-  - `Co-authored-by: OPENCODE AI (Insane DeepSeek V4.1) <noreply@opencode.ai>`
-  - `Co-authored-by: OPENCODE AI (Brilliant Claude Sonnet 4.5) <noreply@opencode.ai>`
-  - `Co-authored-by: OPENCODE AI (Chaotic Gemini 4 Carbon) <noreply@opencode.ai>`
+  - `Co-authored-by: OPENCODE AI (Insane DeepSeek V4.1) <219766164+opencode-agent[bot]@users.noreply.github.com>`
+  - `Co-authored-by: OPENCODE AI (Brilliant Claude Sonnet 4.5) <219766164+opencode-agent[bot]@users.noreply.github.com>`
+  - `Co-authored-by: OPENCODE AI (Chaotic Gemini 4 Carbon) <219766164+opencode-agent[bot]@users.noreply.github.com>`
 
   Choose a creative, expressive mood descriptor that reflects the task's difficulty, complexity, or overall vibe. Be playful and don't hesitate to use humorous or exaggerated descriptions when appropriate.
 
   If the mood cannot be determined, use the exact model name without a mood descriptor:
-  `Co-authored-by: OPENCODE AI (<Model Name>) <noreply@opencode.ai>`
+  `Co-authored-by: OPENCODE AI (<Model Name>) <219766164+opencode-agent[bot]@users.noreply.github.com>`
 
   If the exact model name cannot be determined, omit the parentheses and use:
-  `Co-authored-by: OPENCODE AI <noreply@opencode.ai>`
+  `Co-authored-by: OPENCODE AI <219766164+opencode-agent[bot]@users.noreply.github.com>`
 
 - After the blank line in a commit message, list requested co-authors in the user's order, one `Co-authored-by: Name <email>` trailer per person. Use their supplied name and email. When they supply only an email, use the text before `@` as the display name. Put these trailers above the AI trailer when it is included.
 
   ```text
   Co-authored-by: Linh Nguyen <linh@example.com>
   Co-authored-by: sam <sam@example.com>
-  Co-authored-by: OPENCODE AI (Insane DeepSeek V4.1) <noreply@opencode.ai>
+  Co-authored-by: OPENCODE AI (Insane DeepSeek V4.1) <219766164+opencode-agent[bot]@users.noreply.github.com>
   ```
 
 - When making comments, pull requests (PRs), or code reviews on Git platforms (like GitHub/Azure etc), append by default a blank line followed by the attribution footer: `<emoji> Generated with [OPENCODE AI (<Mood> <Model Name>)](https://opencode.ai)`.
