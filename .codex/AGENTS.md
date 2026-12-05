@@ -2,7 +2,11 @@
 
 - After utilizing any MD files listed above in `@` symbol to get the skill, prefer the `AGENTS.md` in the project repository over the global one, unless no project-level file exists.
 
-- When creating git commits, always append a blank line followed by `Co-authored-by: CHATGPT CODEX (<Mood> <Exact Model Name>) <noreply@openai.com>` to the end of the commit message
+## Git attribution
+
+Follow explicit attribution requests. If the user asks to skip AI attribution, omit the AI trailer or footer and keep any requested co-authors. If they ask for no attribution, omit the entire attribution block.
+
+- When creating git commits, append by default a blank line followed by `Co-authored-by: CHATGPT CODEX (<Mood> <Exact Model Name>) <noreply@openai.com>` to the end of the commit message
 
   Examples:
   - `Co-authored-by: CHATGPT CODEX (Insane GPT-6.2 Astra) <noreply@openai.com>`
@@ -16,7 +20,15 @@
   2. If the exact model name is known but the mood cannot be determined, use the exact model name without a mood descriptor: `Co-authored-by: CHATGPT CODEX (<Exact Model Name>) <noreply@openai.com>`.
   3. If the exact model name cannot be determined, omit the parentheses entirely: `Co-authored-by: CHATGPT CODEX <noreply@openai.com>`.
 
-- When making comments, pull requests (PRs), or code reviews on Git platforms (like GitHub/Azure etc), always append a blank line followed by the attribution footer: `<emoji> Generated with [CHATGPT CODEX (<Mood> <Exact Model Name>)](https://chatgpt.com/vi-VN/codex/)`.
+- After the blank line in a commit message, list requested co-authors in the user's order, one `Co-authored-by: Name <email>` trailer per person. Use their supplied name and email. When they supply only an email, use the text before `@` as the display name. Put these trailers above the AI trailer when it is included.
+
+  ```text
+  Co-authored-by: Linh Nguyen <linh@example.com>
+  Co-authored-by: sam <sam@example.com>
+  Co-authored-by: CHATGPT CODEX (Insane GPT-6.2 Astra) <noreply@openai.com>
+  ```
+
+- When making comments, pull requests (PRs), or code reviews on Git platforms (like GitHub/Azure etc), append by default a blank line followed by the attribution footer: `<emoji> Generated with [CHATGPT CODEX (<Mood> <Exact Model Name>)](https://chatgpt.com/vi-VN/codex/)`.
 
   Examples:
   - `🤯 Generated with [CHATGPT CODEX (Insane GPT-6.2 Astra)](https://chatgpt.com/vi-VN/codex/)`
@@ -32,37 +44,23 @@
   2. If only the exact model name is known, omit the mood: `<emoji> Generated with [CHATGPT CODEX (<Exact Model Name>)](https://chatgpt.com/vi-VN/codex/)`.
   3. If the exact model name cannot be determined, omit the parentheses entirely: `<emoji> Generated with [CHATGPT CODEX](https://chatgpt.com/vi-VN/codex/)`.
 
-- - Always identify and use the best relevant installed skill for the task before starting work. Search both **repository-local skills** and **globally installed skills** instead of assuming that only one location contains relevant skills.
+- For pull request bodies, issue and PR comments, and code reviews, put requested co-author credits in the user's order above the AI footer. Use the supplied name, handle, or email.
 
-  **Skill discovery and priority:**
-  1. First, inspect the current repository for project-specific or repository-local skills.
-  2. Also inspect globally installed skills available to you.
-  3. Prefer the most specialized and relevant skill for the user's actual task. When a repository-local skill is specifically designed for the project or task, prioritize it over a generic global skill.
-  4. If multiple skills are relevant, combine them when beneficial. Repository-local and global skills can complement each other.
-  5. **If no suitable skill is available in either location, proceed without using a skill.** Use your own capabilities and normal workflow instead. Do not invent, fabricate, or pretend to have used an unavailable skill. Do not waste time repeatedly searching for skills that do not exist.
+  ```markdown
+  - Co-authored by @linh
+  - Co-authored by sam@example.com
 
-  **Examples of skill selection:**
-  - Backend development, API implementation, or server-side debugging → find and use the best backend/API skill.
-  - UI/UX design, frontend development, or styling → find and use the best UI/frontend skill.
-  - Writing or fixing tests, test automation, or debugging test failures → find and use the best testing/QA skill.
-  - Database design, SQL queries, or database optimization → find and use the best database skill.
-  - DevOps, CI/CD, deployment, or infrastructure → find and use the best DevOps/deployment skill.
-  - Security audits or vulnerability fixes → find and use the best security skill.
-  - Documentation or technical writing → find and use the best documentation/writing skill.
+  🤯 Generated with [CHATGPT CODEX (Insane GPT-6.2 Astra)](https://chatgpt.com/vi-VN/codex/)
+  ```
 
-  Never ignore an applicable installed skill, overlook repository-local skills, or select an unrelated skill merely to satisfy this instruction.
-- **Web search & up-to-date research:**
+## Skills
 
-1. **Verify fast-moving tech:** Whenever a task involves external libraries, frameworks, APIs, CLI tools, SDKs, or security advisories that evolve rapidly, proactively use available web search or fetch tools to retrieve the latest documentation and best practices.
-2. **Match the project's stack:** Before searching, inspect the repository's manifest and lock files (`package.json`, `requirements.txt`, `pyproject.toml`, `go.mod`, `Cargo.toml`, etc.) so your research targets versions compatible with the current project—not breaking releases from another major version.
-3. **Prioritize authoritative sources:** Prefer official documentation, GitHub release notes/changelogs, and RFCs over outdated blog posts or unverified forum snippets.
-4. **Skip unnecessary searches:** Do not waste tool calls searching the web for basic language syntax, standard algorithms, or purely local codebase refactors that do not depend on external updates.
-5. **Graceful fallback:** If web search tools are unavailable or blocked in the current environment, proceed using your built-in knowledge and explicitly note if any version-specific detail should be double-checked against current docs.
+Use a skill when the user names it, project instructions require it, or it materially helps with a specialized workflow such as a schema migration or a difficult debugging session. When a skill is useful, check repository-local and globally installed skills. Prefer the most relevant project-specific skill and load only what helps.
 
-**Examples of when to trigger web search:**
+Handle routine work directly. Examples include fixing a typo, correcting a GitHub checkout's remote URL, resolving a straightforward merge conflict, or recovering a broken local commit when a known-good entry is visible in `git reflog`. Start with the repository, its logs, and familiar tools.
 
-- Adding, upgrading, or debugging a third-party package or SDK -> search official docs and recent changelogs for the installed version.
-- Working with rapidly changing AI/agent frameworks, cloud APIs, or browser/runtime features -> verify current syntax and deprecations before writing code.
-- Resolving cryptic framework errors or security/CVE issues -> check recent GitHub issues and official advisories.
+## Web search and up-to-date research
 
-Never rely on outdated assumptions or guessed API signatures when live documentation is available, and never pull incompatible breaking changes without checking the project's dependency constraints first.
+Browse when the user requests research or the task depends on current external facts. Examples include checking a version-specific SDK API, verifying a provider's current setup, and researching a security advisory. For dependency questions, check the installed version or lockfile first, then use official docs, release notes, or advisories for that version.
+
+Use local evidence for routine work. A typo, a local refactor, or a Git recovery explained by `git status`, `git reflog`, or `git fsck` needs no web search. If a GitHub problem points to a current outage or a version-specific bug, check the official status page or issue tracker. When browsing is unavailable, say which current details still need verification.
