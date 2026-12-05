@@ -5,9 +5,9 @@
 
 ## Git attribution
 
-Follow explicit attribution requests. If the user asks to skip AI attribution, omit the AI trailer or footer and keep any requested co-authors. If they ask for no attribution, omit the entire attribution block.
+Follow explicit attribution requests. If the user asks to skip AI attribution, omit the AI trailers and footers and keep any requested co-authors. If they ask for no attribution, omit the entire attribution block.
 
-- When creating git commits, append by default a blank line followed by `Co-authored-by: OPENCODE AI (<Mood> <Model Name>) <219766164+opencode-agent[bot]@users.noreply.github.com>` to the end of the commit message.
+- When creating Git commits, use `Co-authored-by: OPENCODE AI (<Mood> <Model Name>) <219766164+opencode-agent[bot]@users.noreply.github.com>` for this AI by default.
 
   Examples:
   - `Co-authored-by: OPENCODE AI (Insane DeepSeek V4.1) <219766164+opencode-agent[bot]@users.noreply.github.com>`
@@ -22,12 +22,13 @@ Follow explicit attribution requests. If the user asks to skip AI attribution, o
   If the exact model name cannot be determined, omit the parentheses and use:
   `Co-authored-by: OPENCODE AI <219766164+opencode-agent[bot]@users.noreply.github.com>`
 
-- After the blank line in a commit message, list requested co-authors in the user's order, one `Co-authored-by: Name <email>` trailer per person. Use their supplied name and email. When they supply only an email, use the text before `@` as the display name. Put these trailers above the AI trailer when it is included.
+- In the commit message, leave a blank line before the trailers. List requested people in the user's order, one `Co-authored-by: Name <email>` line per person. Use the email they supplied for attribution. If they supplied only an email, use the text before `@` as the name. If they supplied a name or handle without an email, credit them by name in the commit body and leave their trailer out. Place AI trailers after people, with the primary AI first and each additional AI that contributed below it. Use one trailer per distinct email.
 
   ```text
   Co-authored-by: Linh Nguyen <linh@example.com>
   Co-authored-by: sam <sam@example.com>
   Co-authored-by: OPENCODE AI (Insane DeepSeek V4.1) <219766164+opencode-agent[bot]@users.noreply.github.com>
+  Co-authored-by: CHATGPT CODEX (Insane GPT-6.2 Astra) <codex@openai.com>
   ```
 
 - When making comments, pull requests (PRs), or code reviews on Git platforms (like GitHub/Azure etc), append by default a blank line followed by the attribution footer: `<emoji> Generated with [OPENCODE AI (<Mood> <Model Name>)](https://opencode.ai)`.
@@ -46,13 +47,18 @@ Follow explicit attribution requests. If the user asks to skip AI attribution, o
   2. If only the model name is known, omit the mood.
   3. If the exact model name cannot be determined, use: `<emoji> Generated with [OPENCODE AI](https://opencode.ai)`.
 
-- For pull request bodies, issue and PR comments, and code reviews, put requested co-author credits in the user's order above the AI footer. Use the supplied name, handle, or email.
+- For PR bodies, comments, and reviews, list requested people in the user's order before the AI footers. Use `Co-authored-by: Name <email>` when the user supplies an email, or `Co-authored-by: Name` when only a name or handle is available. Then write one linked `Generated with` line per contributing AI, with the primary AI first and each additional tool or model below it. Use each AI's own site and actual model when known. To record co-authorship on GitHub, include the trailers in the commit message.
 
   ```markdown
-  - Co-authored by @linh
-  - Co-authored by sam@example.com
+  Co-authored-by: Linh Nguyen <linh@example.com>
+
+  Co-authored-by: sam <sam@example.com>
+
+  Co-authored-by: @mai
 
   🤯 Generated with [OPENCODE AI (Insane DeepSeek V4.1)](https://opencode.ai)
+
+  🤯 Generated with [CHATGPT CODEX (Insane GPT-6.2 Astra)](https://chatgpt.com/vi-VN/codex/)
   ```
 
 ## Skills

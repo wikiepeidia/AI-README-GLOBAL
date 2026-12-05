@@ -5,9 +5,13 @@
 
 ## Git attribution
 
-Follow explicit attribution requests. If the user asks to skip AI attribution, omit the AI trailer or footer and keep any requested co-authors. If they ask for no attribution, omit the entire attribution block.
+Follow explicit attribution requests. If the user asks to skip AI attribution, omit the AI trailers and footers and keep any requested co-authors. If they ask for no attribution, omit the entire attribution block.
 
-- When creating git commits, append by default a blank line followed by `Co-authored-by: GOOGLE GEMINI AI (<Mood> <Model Name>) <176961590+gemini-code-assist[bot]@users.noreply.github.com>` to the end of the commit message.
+- Choose the co-author email from the tool handling the task. **Google Antigravity for VS Code** and other Antigravity clients use `antigravity@google.com` with the display name `GOOGLE ANTIGRAVITY AI`, including when the model is Gemini. **Gemini CLI** and **Gemini Code Assist** use `176961590+gemini-code-assist[bot]@users.noreply.github.com` with the display name `GOOGLE GEMINI AI`. Use the active model name for the display label when known. If the tool is unclear, ask which one the user is running before choosing an email. [Attribution reference](https://github.com/prdai/dotfiles/pull/139)
+
+  `Co-authored-by: GOOGLE ANTIGRAVITY AI (Chaotic Gemini 4 Neon) <antigravity@google.com>`
+
+- For Gemini CLI and Gemini Code Assist commits, use `Co-authored-by: GOOGLE GEMINI AI (<Mood> <Model Name>) <176961590+gemini-code-assist[bot]@users.noreply.github.com>` by default.
 
   Examples:
   - `Co-authored-by: GOOGLE GEMINI AI (Insane Gemini 4 Carbon) <176961590+gemini-code-assist[bot]@users.noreply.github.com>`
@@ -22,17 +26,16 @@ Follow explicit attribution requests. If the user asks to skip AI attribution, o
   If the exact model name cannot be determined, omit the parentheses and use:
   `Co-authored-by: GOOGLE GEMINI AI <176961590+gemini-code-assist[bot]@users.noreply.github.com>`
 
-- After the blank line in a commit message, list requested co-authors in the user's order, one `Co-authored-by: Name <email>` trailer per person. Use their supplied name and email. When they supply only an email, use the text before `@` as the display name. Put these trailers above the AI trailer when it is included.
+- In the commit message, leave a blank line before the trailers. List requested people in the user's order, one `Co-authored-by: Name <email>` line per person. Use the email they supplied for attribution. If they supplied only an email, use the text before `@` as the name. If they supplied a name or handle without an email, credit them by name in the commit body and leave their trailer out. Place AI trailers after people, with the primary AI first and each additional AI that contributed below it. Use one trailer per distinct email.
 
   ```text
   Co-authored-by: Linh Nguyen <linh@example.com>
   Co-authored-by: sam <sam@example.com>
   Co-authored-by: GOOGLE GEMINI AI (Insane Gemini 4 Carbon) <176961590+gemini-code-assist[bot]@users.noreply.github.com>
+  Co-authored-by: CHATGPT CODEX (Insane GPT-6.2 Astra) <codex@openai.com>
   ```
 
-- The address above credits Gemini CLI through Google's Gemini Code Assist GitHub bot. For work done through Antigravity, use `antigravity@google.com` and the Antigravity display name, regardless of which model it ran. Follow the same mood and model fallback rules. [Reference PR](https://github.com/prdai/dotfiles/pull/139)
-
-  `Co-authored-by: Antigravity (Chaotic Gemini 4 Neon) <antigravity@google.com>`
+- Apply the same trailer order and model-name fallbacks to Antigravity. Include the complete trailer as literal text in the Git commit message, including drafts for the VS Code Source Control input. After creating a commit, check its saved message with `git log -1 --format=%B | git interpret-trailers --parse` and confirm the expected email is present when attribution is enabled. If a commit already lacks the expected trailer, report it and ask before amending.
 
 - When making comments, pull requests (PRs), or code reviews on Git platforms (like GitHub/Azure etc), append by default a blank line followed by the attribution footer: `<emoji> Generated with [GOOGLE GEMINI AI (<Mood> <Model Name>)](https://gemini.google.com)`.
 
@@ -50,13 +53,18 @@ Follow explicit attribution requests. If the user asks to skip AI attribution, o
   2. If only the model name is known, omit the mood.
   3. If the exact model name cannot be determined, use: `<emoji> Generated with [GOOGLE GEMINI AI](https://gemini.google.com)`.
 
-- For pull request bodies, issue and PR comments, and code reviews, put requested co-author credits in the user's order above the AI footer. Use the supplied name, handle, or email.
+- For PR bodies, comments, and reviews, list requested people in the user's order before the AI footers. Use `Co-authored-by: Name <email>` when the user supplies an email, or `Co-authored-by: Name` when only a name or handle is available. Then write one linked `Generated with` line per contributing AI, with the primary AI first and each additional tool or model below it. Use each AI's own site and actual model when known. To record co-authorship on GitHub, include the trailers in the commit message.
 
   ```markdown
-  - Co-authored by @linh
-  - Co-authored by sam@example.com
+  Co-authored-by: Linh Nguyen <linh@example.com>
+
+  Co-authored-by: sam <sam@example.com>
+
+  Co-authored-by: @mai
 
   🤯 Generated with [GOOGLE GEMINI AI (Insane Gemini 4 Carbon)](https://gemini.google.com)
+
+  🤯 Generated with [CHATGPT CODEX (Insane GPT-6.2 Astra)](https://chatgpt.com/vi-VN/codex/)
   ```
 
 ## Skills

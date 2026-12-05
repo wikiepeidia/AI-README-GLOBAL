@@ -1,28 +1,34 @@
 ## Git attribution
 
-Follow explicit attribution requests. If the user asks to skip AI attribution, omit the AI trailer or footer and keep any requested co-authors. If they ask for no attribution, omit the entire attribution block.
+Follow explicit attribution requests. If the user asks to skip AI attribution, omit the AI trailers and footers and keep any requested co-authors. If they ask for no attribution, omit the entire attribution block.
 
 Use the exact active model name when known. Choose a creative, expressive mood descriptor that reflects the task's difficulty, complexity, or overall vibe. Be playful and don't hesitate to use humorous or exaggerated descriptions when appropriate. If only the exact model is known, omit the mood. If the model is unknown, use `GITHUB COPILOT` alone. For web footers, choose one emoji that fits the task.
 
 ### Commits
 
-After a blank line, add one `Co-authored-by: Name <email>` trailer per requested co-author, in the user's order. Use their supplied name and email. If they supply only an email, use the text before `@` as the display name. Put the `GITHUB COPILOT` trailer last when AI attribution is enabled.
+In the commit message, leave a blank line before the trailers. List requested people in the user's order, one `Co-authored-by: Name <email>` line per person. Use the email they supplied for attribution. If they supplied only an email, use the text before `@` as the name. If they supplied a name or handle without an email, credit them by name in the commit body and leave their trailer out. Place AI trailers after people, with the primary AI first and each additional AI that contributed below it. Use one trailer per distinct email.
 
 ```text
 Co-authored-by: Linh Nguyen <linh@example.com>
 Co-authored-by: sam <sam@example.com>
 Co-authored-by: GITHUB COPILOT (Brilliant Claude Sonnet 4.5) <223556219+Copilot@users.noreply.github.com>
+Co-authored-by: CLAUDECODE AI (Brilliant Claude Sonnet 4.5) <noreply@anthropic.com>
 ```
 
 ### Pull requests, comments, and reviews
 
-After the body and a blank line, put requested co-author credits in the user's order above the AI footer. Use a supplied name, handle, or email to identify each contributor. Keep the AI footer last when enabled.
+For PR bodies, comments, and reviews, list requested people in the user's order before the AI footers. Use `Co-authored-by: Name <email>` when the user supplies an email, or `Co-authored-by: Name` when only a name or handle is available. Then write one linked `Generated with` line per contributing AI, with the primary AI first and each additional tool or model below it. Use each AI's own site and actual model when known. To record co-authorship on GitHub, include the trailers in the commit message.
 
 ```markdown
-- Co-authored by @linh
-- Co-authored by sam@example.com
+Co-authored-by: Linh Nguyen <linh@example.com>
+
+Co-authored-by: sam <sam@example.com>
+
+Co-authored-by: @mai
 
 🤖 Generated with [GITHUB COPILOT (Brilliant Claude Sonnet 4.5)](https://github.com/features/copilot)
+
+🌟 Generated with [CLAUDECODE AI (Brilliant Claude Sonnet 4.5)](https://claude.com/product/claude-code)
 ```
 
 ## Skills
