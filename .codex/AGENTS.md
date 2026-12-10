@@ -59,6 +59,19 @@ Follow explicit attribution requests. If the user asks to skip AI attribution, o
   🌟 Generated with [CLAUDECODE AI (Brilliant Claude Sonnet 4.5)](https://claude.com/product/claude-code)
   ```
 
+## Branch & Pull Request Workflow
+
+When the user asks to commit or ship work, choose between a Pull Request and a direct commit to the default branch (`main`/`master`) based on the scope of the change—unless the user explicitly asks for one or the other:
+
+- **Open a Pull Request (substantial features & non-trivial work only):** Create a descriptive topic branch and open a PR into the default branch (e.g., via `gh pr create`) only for meaningful, self-contained units of work. Keep PRs high-signal and substantive (useful for clean review history and GitHub PR achievements like Pull Shark without noisy spam):
+  - Multi-file features, new modules/endpoints, or notable UI workflows.
+  - Architectural refactors, dependency/schema migrations, or new CI/CD and tooling pipelines.
+  - Complex bug fixes that require root-cause changes and new or updated regression tests.
+- **Commit/push directly (trivial or tiny edits—do NOT open low-effort PRs):** Do not create a branch and PR for minor, routine tweaks unless explicitly requested. Commit directly to the current/default branch instead:
+  - Editing a few lines in a single file, fixing typos, or tweaking comments/Markdown formatting.
+  - Minor config/version bumps, small `.gitignore` additions, or quick style/lint cleanups.
+- **Pre-PR verification:** Always run the project's test suite, linter, or build check before pushing and opening a PR (for example, `python -m unittest`, `pytest`, `npm test`, or `cargo test`, matching what the repository uses).
+
 ## Skills
 
 Use a skill when the user names it, project instructions require it, or it materially helps with a specialized workflow such as a schema migration or a difficult debugging session. When a skill is useful, check repository-local and globally installed skills. Prefer the most relevant project-specific skill and load only what helps.
