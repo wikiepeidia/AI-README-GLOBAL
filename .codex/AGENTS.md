@@ -71,6 +71,7 @@ When the user asks to commit or ship work, choose between a Pull Request and a d
   - Editing a few lines in a single file, fixing typos, or tweaking comments/Markdown formatting.
   - Minor config/version bumps, small `.gitignore` additions, or quick style/lint cleanups.
 - **Pre-PR verification:** Always run the project's test suite, linter, or build check before pushing and opening a PR (for example, `python -m unittest`, `pytest`, `npm test`, or `cargo test`, matching what the repository uses).
+- **Post-PR cleanup:** After pushing and creating a PR, switch back to the default branch (`main`/`master`) so `git pull` works cleanly after merging—unless the user needs to test or iterate on the PR branch locally.
 
 ## Skills
 
