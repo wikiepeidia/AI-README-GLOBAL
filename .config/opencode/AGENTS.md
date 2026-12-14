@@ -28,7 +28,7 @@ Follow explicit attribution requests. If the user asks to skip AI attribution, o
   Co-authored-by: Linh Nguyen <linh@example.com>
   Co-authored-by: sam <sam@example.com>
   Co-authored-by: OPENCODE AI (Insane DeepSeek V4.1) <219766164+opencode-agent[bot]@users.noreply.github.com>
-  Co-authored-by: CHATGPT CODEX (Insane GPT-6.2 Astra) <codex@openai.com>
+  Co-authored-by: CHATGPT CODEX (Insane GPT-6.2 Astra) <267193182+codex@users.noreply.github.com>
   ```
 
 - When making comments, pull requests (PRs), or code reviews on Git platforms (like GitHub/Azure etc), append by default a blank line followed by the attribution footer: `<emoji> Generated with [OPENCODE AI (<Mood> <Model Name>)](https://opencode.ai)`.
@@ -74,6 +74,29 @@ When the user asks to commit or ship work, choose between a Pull Request and a d
   - Minor config/version bumps, small `.gitignore` additions, or quick style/lint cleanups.
 - **Pre-PR verification:** Always run the project's test suite, linter, or build check before pushing and opening a PR (for example, `python -m unittest`, `pytest`, `npm test`, or `cargo test`, matching what the repository uses).
 - **Post-PR cleanup:** After pushing and creating a PR, switch back to the default branch (`main`/`master`) so `git pull` works cleanly after merging—unless the user needs to test or iterate on the PR branch locally. When setting up a repo or merging PRs, ensure GitHub's auto-delete for merged head branches is enabled (`gh repo edit --delete-branch-on-merge` or `gh pr merge --delete-branch`), and clean up merged local branches (`git branch -d <branch>`, `git fetch --prune`).
+
+## Pull request reviewers
+
+After opening a PR, get a bot review that fits its size. Use only these two reviewers:
+
+| Reviewer | Use it for | How to summon it | Co-author email |
+|---|---|---|---|
+| ChatGPT Codex (`chatgpt-codex-connector[bot]`) | **Quick checks**: the default for every PR | Reviews automatically when the PR opens; comment `@codex review` after new pushes | `199175422+chatgpt-codex-connector[bot]@users.noreply.github.com` |
+| CodeRabbit (`coderabbitai[bot]`) | **Heavy tasks**: large or risky PRs (security, money, data loss, migrations), or when the user asks | Comment `@coderabbitai review` on a line by itself | `136622811+coderabbitai[bot]@users.noreply.github.com` |
+
+- CodeRabbit is slow and rate-limited, so don't summon it for routine PRs or block on it.
+- If a bot isn't installed on the repository, its summon does nothing; skip it.
+- Read every review, fix the findings that are right, reply on each thread with what changed (or why not), and resolve it.
+- A commit that fixes a bot's finding gets that bot's `Co-authored-by:` trailer. Add one `Reviewed by` line per bot that reviewed to the end of the PR body. Never credit a bot that didn't review.
+
+## Temporary files
+
+When a task needs scratch files that don't belong in the project, such as a throwaway test to check for a bug, a repro script, a quick render or a log, put them in the user's temp folder, never in the repository:
+
+- Make one folder per task inside the system temp directory: `%TEMP%` on Windows (`C:\Users\<user>\AppData\Local\Temp`), `$TMPDIR` or `/tmp` on macOS and Linux. For example: `<temp>/<agent>-<task>/check_parser.py`.
+- Run them from there. Pass the project's paths as arguments or add the project to the import path, so nothing extra lands in the working tree and nothing gets committed by accident.
+- When you mention a temp file to the user, give its full absolute path.
+- Delete the folder when you're done, unless the user wants to keep it. If a check is worth keeping as a regression test, add it to the project's test suite instead.
 
 ## Skills
 
