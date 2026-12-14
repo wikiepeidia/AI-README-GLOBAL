@@ -89,6 +89,15 @@ After opening a PR, get a bot review that fits its size. Use only these two revi
 - Read every review, fix the findings that are right, reply on each thread with what changed (or why not), and resolve it.
 - A commit that fixes a bot's finding gets that bot's `Co-authored-by:` trailer. Add one `Reviewed by` line per bot that reviewed to the end of the PR body. Never credit a bot that didn't review.
 
+## Temporary files
+
+When a task needs scratch files that don't belong in the project, such as a throwaway test to check for a bug, a repro script, a quick render or a log, put them in the user's temp folder, never in the repository:
+
+- Make one folder per task inside the system temp directory: `%TEMP%` on Windows (`C:\Users\<user>\AppData\Local\Temp`), `$TMPDIR` or `/tmp` on macOS and Linux. For example: `<temp>/<agent>-<task>/check_parser.py`.
+- Run them from there. Pass the project's paths as arguments or add the project to the import path, so nothing extra lands in the working tree and nothing gets committed by accident.
+- When you mention a temp file to the user, give its full absolute path.
+- Delete the folder when you're done, unless the user wants to keep it. If a check is worth keeping as a regression test, add it to the project's test suite instead.
+
 ## Skills
 
 Use a skill when the user names it, project instructions require it, or it materially helps with a specialized workflow such as a schema migration or a difficult debugging session. When a skill is useful, check repository-local and globally installed skills. Prefer the most relevant project-specific skill and load only what helps.
