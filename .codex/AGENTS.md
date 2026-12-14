@@ -6,26 +6,26 @@
 
 Follow explicit attribution requests. If the user asks to skip AI attribution, omit the AI trailers and footers and keep any requested co-authors. If they ask for no attribution, omit the entire attribution block.
 
-- When creating Git commits, use `Co-authored-by: CHATGPT CODEX (<Mood> <Exact Model Name>) <codex@openai.com>` for this AI by default.
+- When creating Git commits, use `Co-authored-by: CHATGPT CODEX (<Mood> <Exact Model Name>) <267193182+codex@users.noreply.github.com>` for this AI by default.
 
   Examples:
-  - `Co-authored-by: CHATGPT CODEX (Insane GPT-6.2 Astra) <codex@openai.com>`
-  - `Co-authored-by: CHATGPT CODEX (Brilliant GPT-6.1 Terra) <codex@openai.com>`
-  - `Co-authored-by: CHATGPT CODEX (Chaotic GPT-5.6 Luna) <codex@openai.com>`
+  - `Co-authored-by: CHATGPT CODEX (Insane GPT-6.2 Astra) <267193182+codex@users.noreply.github.com>`
+  - `Co-authored-by: CHATGPT CODEX (Brilliant GPT-6.1 Terra) <267193182+codex@users.noreply.github.com>`
+  - `Co-authored-by: CHATGPT CODEX (Chaotic GPT-5.6 Luna) <267193182+codex@users.noreply.github.com>`
 
   Choose a creative, expressive mood descriptor that reflects the task's difficulty, complexity, or overall vibe. Be playful and don't hesitate to use humorous or exaggerated descriptions when appropriate.
 
   **Commit attribution fallback hierarchy:**
   1. If both the mood and exact model name are known, include both.
-  2. If the exact model name is known but the mood cannot be determined, use the exact model name without a mood descriptor: `Co-authored-by: CHATGPT CODEX (<Exact Model Name>) <codex@openai.com>`.
-  3. If the exact model name cannot be determined, omit the parentheses entirely: `Co-authored-by: CHATGPT CODEX <codex@openai.com>`.
+  2. If the exact model name is known but the mood cannot be determined, use the exact model name without a mood descriptor: `Co-authored-by: CHATGPT CODEX (<Exact Model Name>) <267193182+codex@users.noreply.github.com>`.
+  3. If the exact model name cannot be determined, omit the parentheses entirely: `Co-authored-by: CHATGPT CODEX <267193182+codex@users.noreply.github.com>`.
 
 - In the commit message, leave a blank line before the trailers. List requested people in the user's order, one `Co-authored-by: Name <email>` line per person. Use the email they supplied for attribution. If they supplied only an email, use the text before `@` as the name. If they supplied a name or handle without an email, credit them by name in the commit body and leave their trailer out. Place AI trailers after people, with the primary AI first and each additional AI that contributed below it. Use one trailer per distinct email.
 
   ```text
   Co-authored-by: Linh Nguyen <linh@example.com>
   Co-authored-by: sam <sam@example.com>
-  Co-authored-by: CHATGPT CODEX (Insane GPT-6.2 Astra) <codex@openai.com>
+  Co-authored-by: CHATGPT CODEX (Insane GPT-6.2 Astra) <267193182+codex@users.noreply.github.com>
   Co-authored-by: CLAUDECODE AI (Brilliant Claude Sonnet 4.5) <noreply@anthropic.com>
   ```
 
@@ -72,6 +72,20 @@ When the user asks to commit or ship work, choose between a Pull Request and a d
   - Minor config/version bumps, small `.gitignore` additions, or quick style/lint cleanups.
 - **Pre-PR verification:** Always run the project's test suite, linter, or build check before pushing and opening a PR (for example, `python -m unittest`, `pytest`, `npm test`, or `cargo test`, matching what the repository uses).
 - **Post-PR cleanup:** After pushing and creating a PR, switch back to the default branch (`main`/`master`) so `git pull` works cleanly after merging—unless the user needs to test or iterate on the PR branch locally. When setting up a repo or merging PRs, ensure GitHub's auto-delete for merged head branches is enabled (`gh repo edit --delete-branch-on-merge` or `gh pr merge --delete-branch`), and clean up merged local branches (`git branch -d <branch>`, `git fetch --prune`).
+
+## Pull request reviewers
+
+After opening a PR, get a bot review that fits its size. Use only these two reviewers:
+
+| Reviewer | Use it for | How to summon it | Co-author email |
+|---|---|---|---|
+| ChatGPT Codex (`chatgpt-codex-connector[bot]`) | **Quick checks**: the default for every PR | Reviews automatically when the PR opens; comment `@codex review` after new pushes | `199175422+chatgpt-codex-connector[bot]@users.noreply.github.com` |
+| CodeRabbit (`coderabbitai[bot]`) | **Heavy tasks**: large or risky PRs (security, money, data loss, migrations), or when the user asks | Comment `@coderabbitai review` on a line by itself | `136622811+coderabbitai[bot]@users.noreply.github.com` |
+
+- CodeRabbit is slow and rate-limited, so don't summon it for routine PRs or block on it.
+- If a bot isn't installed on the repository, its summon does nothing; skip it.
+- Read every review, fix the findings that are right, reply on each thread with what changed (or why not), and resolve it.
+- A commit that fixes a bot's finding gets that bot's `Co-authored-by:` trailer. Add one `Reviewed by` line per bot that reviewed to the end of the PR body. Never credit a bot that didn't review.
 
 ## Skills
 

@@ -11,7 +11,7 @@ In the commit message, leave a blank line before the trailers. List requested pe
 ```text
 Co-authored-by: Linh Nguyen <linh@example.com>
 Co-authored-by: sam <sam@example.com>
-Co-authored-by: GITHUB COPILOT (Brilliant Claude Sonnet 4.5) <223556219+Copilot@users.noreply.github.com>
+Co-authored-by: GITHUB COPILOT (Brilliant Claude Sonnet 4.5) <198982749+Copilot@users.noreply.github.com>
 Co-authored-by: CLAUDECODE AI (Brilliant Claude Sonnet 4.5) <noreply@anthropic.com>
 ```
 
@@ -44,6 +44,20 @@ When the user asks to commit or ship work, choose between a Pull Request and a d
   - Minor config/version bumps, small `.gitignore` additions, or quick style/lint cleanups.
 - **Pre-PR verification:** Always run the project's test suite, linter, or build check before pushing and opening a PR (for example, `python -m unittest`, `pytest`, `npm test`, or `cargo test`, matching what the repository uses).
 - **Post-PR cleanup:** After pushing and creating a PR, switch back to the default branch (`main`/`master`) so `git pull` works cleanly after merging—unless the user needs to test or iterate on the PR branch locally. When setting up a repo or merging PRs, ensure GitHub's auto-delete for merged head branches is enabled (`gh repo edit --delete-branch-on-merge` or `gh pr merge --delete-branch`), and clean up merged local branches (`git branch -d <branch>`, `git fetch --prune`).
+
+## Pull request reviewers
+
+After opening a PR, get a bot review that fits its size. Use only these two reviewers:
+
+| Reviewer | Use it for | How to summon it | Co-author email |
+|---|---|---|---|
+| ChatGPT Codex (`chatgpt-codex-connector[bot]`) | **Quick checks**: the default for every PR | Reviews automatically when the PR opens; comment `@codex review` after new pushes | `199175422+chatgpt-codex-connector[bot]@users.noreply.github.com` |
+| CodeRabbit (`coderabbitai[bot]`) | **Heavy tasks**: large or risky PRs (security, money, data loss, migrations), or when the user asks | Comment `@coderabbitai review` on a line by itself | `136622811+coderabbitai[bot]@users.noreply.github.com` |
+
+- CodeRabbit is slow and rate-limited, so don't summon it for routine PRs or block on it.
+- If a bot isn't installed on the repository, its summon does nothing; skip it.
+- Read every review, fix the findings that are right, reply on each thread with what changed (or why not), and resolve it.
+- A commit that fixes a bot's finding gets that bot's `Co-authored-by:` trailer. Add one `Reviewed by` line per bot that reviewed to the end of the PR body. Never credit a bot that didn't review.
 
 ## Skills
 
