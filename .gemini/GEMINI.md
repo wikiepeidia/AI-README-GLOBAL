@@ -81,16 +81,32 @@ When the user asks to commit or ship work, choose between a Pull Request and a d
 
 ## Pull request reviewers
 
-After opening a PR, get a bot review that fits its size. Use only these two reviewers:
+Use only the two bots below. Both have usage limits shared by all your PRs, so treat each review as something you pay for: **one bot and one review per PR, two reviews at most**.
 
 | Reviewer | Use it for | How to summon it | Co-author email |
 |---|---|---|---|
-| ChatGPT Codex (`chatgpt-codex-connector[bot]`) | **Quick checks**: the default for every PR | Reviews automatically when the PR opens; comment `@codex review` after new pushes | `199175422+chatgpt-codex-connector[bot]@users.noreply.github.com` |
-| CodeRabbit (`coderabbitai[bot]`) | **Heavy tasks**: large or risky PRs (security, money, data loss, migrations), or when the user asks | Comment `@coderabbitai review` on a line by itself | `136622811+coderabbitai[bot]@users.noreply.github.com` |
+| ChatGPT Codex (`chatgpt-codex-connector[bot]`) | The default for normal features and fixes | Usually reviews by itself when the PR opens; `@codex review` asks for another | `199175422+chatgpt-codex-connector[bot]@users.noreply.github.com` |
+| CodeRabbit (`coderabbitai[bot]`) | Large or risky PRs (security, money, data loss, migrations), or when the user asks | Comment `@coderabbitai review` on a line by itself | `136622811+coderabbitai[bot]@users.noreply.github.com` |
 
-- CodeRabbit is slow and rate-limited, so don't summon it for routine PRs or block on it.
-- If a bot isn't installed on the repository, its summon does nothing; skip it.
-- Read every review, fix the findings that are right, reply on each thread with what changed (or why not), and resolve it.
+Their limits, from the official docs in December 2026 (check again if it matters):
+
+- **Codex:** GitHub reviews need a paid ChatGPT plan; Free and Go don't include Codex Cloud. Plus has five-hour and weekly limits. The docs give no number of reviews, so check the usage page in the Codex settings.
+- **CodeRabbit:** free on public repositories, with 1 to 10 reviews per hour depending on stars. Assume 1 for a small repository. Reviews come back one by one as older ones pass the hour. Every re-review counts, and under 10 stars it may only start by comment. Private repositories on the Free plan only get a summary.
+
+Before a review:
+
+1. Finish the work, pass the tests and read your own diff for edge cases, odd input and leftovers. Open the PR only then, because opening it may already use a review.
+2. Skip bots for docs, typos, config and small styling.
+3. Never summon both bots for the same commit, or a bot that isn't installed on the repository.
+4. If a bot says it's out of quota, don't ping it again until the limit resets. Use the other bot only if the change is risky; otherwise review it yourself and say so in the PR.
+
+After a review:
+
+- Fix all the correct findings together and push once. Never push or summon once per finding.
+- Reply on each thread with what changed (or why not), and resolve it.
+- Ask for a second review only if the fixes changed risky or substantial code. Then stop, and tell the user what no bot has checked.
+- Don't block a routine PR on a slow bot.
+- If a bot keeps repeating a wrong finding, add a rule against it to the repository (Codex reads `## Code Review Rules` in `AGENTS.md`) instead of arguing in every PR.
 - A commit that fixes a bot's finding gets that bot's `Co-authored-by:` trailer. Add one `Reviewed by` line per bot that reviewed to the end of the PR body. Never credit a bot that didn't review.
 
 ## Temporary files
