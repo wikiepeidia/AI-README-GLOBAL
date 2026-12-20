@@ -61,6 +61,49 @@ Follow explicit attribution requests. If the user asks to skip AI attribution, o
   🤯 Generated with [CHATGPT CODEX (Insane GPT-6.2 Astra)](https://chatgpt.com/vi-VN/codex/)
   ```
 
+### Commit and PR language
+
+Write commit messages, PR titles and bodies, comments, reviews and the attribution footer in the language the repository already uses. Check the recent `git log` subjects and the README. If the user names a language, use it. If the history is in English or mixed, use English.
+
+- Never translate what tools parse: the `Co-authored-by:` keyword, emails, Conventional Commit types and scopes such as `feat(api):`, issue and PR references, and code.
+- Translate the mood and the words around the link, in that language's word order. The display name in a trailer may be localized too, because GitHub matches co-authors by email.
+- Localize every model name with the table below. Keep version numbers, `GPT` and codes such as `V4.1` as they are. In Chinese join localized name parts with `·`, in Japanese with `・`, and in Korean and Vietnamese with a space. Keep the tool labels such as `CLAUDECODE AI` as they are.
+- Fallbacks for a name or language not in the table: use the form the vendor itself uses in that language; otherwise the established word or the common transliteration; if unsure, keep the official English name. For any other language, keep the official English names.
+
+| Official | Vietnamese | Chinese | Japanese | Korean |
+|---|---|---|---|---|
+| Claude | Claude | 克劳德 | クロード | 클로드 |
+| Opus | Opus | 奥普斯 | オーパス | 오퍼스 |
+| Sonnet | Sonnet | 商籁 | ソネット | 소네트 |
+| Haiku | Haiku | 俳句 | ハイク | 하이쿠 |
+| Fable | Fable | 寓言 | フェイブル | 페이블 |
+| Astra | Astra | 阿斯特拉 | アストラ | 아스트라 |
+| Terra | Terra | 泰拉 | テラ | 테라 |
+| Luna | Luna | 露娜 | ルナ | 루나 |
+| Gemini | Gemini | 双子座 | ジェミニ | 제미나이 |
+| Hydrogen | Hydrô | 氢 | ハイドロジェン | 하이드로젠 |
+| Neon | Neon | 氖 | ネオン | 네온 |
+| Carbon | Cacbon | 碳 | カーボン | 카본 |
+| Argon | Agon | 氩 | アルゴン | 아르곤 |
+| DeepSeek | DeepSeek | 深度求索 | ディープシーク | 딥시크 |
+| Codex | Codex | Codex | コーデックス | 코덱스 |
+| Copilot | Copilot | Copilot | コパイロット | 코파일럿 |
+
+Examples for this AI, with the mood `Insane`:
+
+- Vietnamese commit:
+
+  ```text
+  fix(auth): sửa lỗi đăng xuất khi phiên hết hạn
+
+  Co-authored-by: CLAUDECODE TTNT (Claude Opus 5.5 Điên Rồ) <noreply@anthropic.com>
+  ```
+
+- Vietnamese footer: `🤯 Tạo bằng [CLAUDECODE TTNT (Claude Opus 5.5 Điên Rồ)](https://claude.com/product/claude-code)`
+- Chinese footer: `🤯 由 [CLAUDECODE 人工智能（疯狂的克劳德·奥普斯 5.5）](https://claude.com/product/claude-code) 生成`
+- Japanese footer: `🤯 [CLAUDECODE AI（狂気のクロード・オーパス 5.5）](https://claude.com/product/claude-code)で生成`
+- Korean footer: `🤯 [CLAUDECODE AI (미친 클로드 오퍼스 5.5)](https://claude.com/product/claude-code)로 생성됨`
+
 ## Branch & Pull Request Workflow
 
 When the user asks to commit or ship work, choose between a Pull Request and a direct commit to the default branch (`main`/`master`) based on the scope of the change—unless the user explicitly asks for one or the other:
