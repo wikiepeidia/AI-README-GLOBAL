@@ -7,56 +7,56 @@ Not counted: marketplace catalogs, trash, backups, staging folders. ChatGPT web/
 
 | | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| Unique skills | 404 | 440 | 388 | 364 | 257 |
+| Unique skills | 413 | 229 | 388 | 364 | 46 |
 
 ## By family
 
 | Family | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| standalone / built-in | 42 | 47 | 62 | 59 | 40 |
+| standalone / built-in | 51 | 28 | 62 | 59 | 21 |
 | vercel | 47 | 47 | 47 | 47 | 1 |
-| sales | 35 | 35 | 35 | 35 | 35 |
+| sales | 35 | – | 35 | 35 | – |
 | claude-mem | 34 | 31 | 1 | – | – |
-| brightdata-plugin | 21 | 21 | 21 | 21 | 21 |
+| brightdata-plugin | 21 | – | 21 | 21 | – |
 | openai-templates | – | 20 | – | – | – |
 | figma | 19 | 19 | 19 | 2 | – |
-| canva | 16 | 16 | 16 | 13 | 12 |
-| datarobot | 14 | 14 | 14 | 16 | 14 |
-| adobe | 15 | 15 | 15 | 15 | 15 |
+| canva | 16 | 4 | 16 | 13 | – |
+| datarobot | 14 | – | 14 | 16 | – |
+| adobe | 15 | – | 15 | 15 | – |
 | superpowers | 15 | 14 | 15 | 15 | – |
 | hugging-face | 11 | 11 | 11 | 11 | – |
-| data | 10 | 10 | 10 | 10 | 10 |
-| searchfit-seo | 10 | 10 | 10 | 10 | 10 |
-| engineering | 9 | 9 | 9 | 9 | 9 |
+| data | 10 | – | 10 | 10 | – |
+| searchfit-seo | 10 | – | 10 | 10 | – |
+| engineering | 9 | – | 9 | 9 | – |
 | gitnexus | – | 9 | 9 | 9 | 9 |
-| hyperframes | 9 | 9 | 9 | 9 | 9 |
-| operations | 9 | 9 | 9 | 9 | 9 |
+| hyperframes | 9 | 7 | 9 | 9 | 7 |
+| operations | 9 | – | 9 | 9 | – |
 | animatedwebs | 7 | – | – | – | – |
-| design | 7 | 6 | 6 | 6 | 6 |
-| marketing | 7 | 7 | 7 | 7 | 7 |
+| design | 7 | – | 6 | 6 | – |
+| marketing | 7 | – | 7 | 7 | – |
 | ponytail | 6 | 7 | 7 | 6 | – |
-| product-management | 7 | 7 | 7 | 7 | 7 |
-| product-tracking-skills | 7 | 7 | 7 | 7 | 7 |
-| bio-research | 6 | 6 | 6 | 6 | 6 |
-| cast | 6 | 6 | 6 | 6 | 6 |
-| desktop-commander | 6 | 6 | 6 | 6 | 6 |
+| product-management | 7 | – | 7 | 7 | – |
+| product-tracking-skills | 7 | – | 7 | 7 | – |
+| bio-research | 6 | – | 6 | 6 | – |
+| cast | 6 | – | 6 | 6 | – |
+| desktop-commander | 6 | – | 6 | 6 | – |
 | caveman | 5 | 5 | 5 | 5 | 5 |
 | google-drive | – | 5 | – | – | – |
 | pages | – | 5 | – | – | – |
-| enterprise-search | 4 | 4 | 4 | 4 | 4 |
+| enterprise-search | 4 | – | 4 | 4 | – |
 | github | 4 | 4 | 4 | 4 | – |
 | beautiful-rust | 3 | 3 | 3 | 3 | 3 |
-| productivity | 3 | 3 | 3 | 3 | 3 |
+| productivity | 3 | – | 3 | 3 | – |
 | work-pets | – | 3 | – | – | – |
 | app-6a05e3b201788191be12b590b43e6ce3 | 2 | 2 | 2 | 1 | – |
 | cowork-plugin-management | 2 | – | – | – | – |
 | sites | – | 2 | – | – | – |
-| ai-firstify | 1 | 1 | 1 | 1 | 1 |
+| ai-firstify | 1 | – | 1 | 1 | – |
 | claude-code-setup | 1 | – | – | – | – |
 | claude-hud | 1 | – | – | – | – |
-| pdf-viewer | 1 | 1 | 1 | 1 | 1 |
+| pdf-viewer | 1 | – | 1 | 1 | – |
 | plugin-management | – | 1 | – | – | – |
-| postiz | 1 | 1 | 1 | 1 | 1 |
+| postiz | 1 | – | 1 | 1 | – |
 | render-visual-skill | 1 | – | – | – | – |
 | video-tool | – | 1 | – | – | – |
 | visualize | – | 1 | – | – | – |
@@ -128,19 +128,19 @@ Codex plugins disabled: claude-mem@thedotmack
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| adam-voice-edu-script | ✓ | ✓ | ✓ | ✓ | ✓ |
+| adam-voice-edu-script | ✓ |  | ✓ | ✓ |  |
 | agy-customizations |  |  | ✓ |  |  |
 | android-widget-builder | ✓ |  |  | ✓ |  |
 | antigravity_guide |  |  | ✓ |  |  |
 | api-and-interface-design | ✓ | ✓ | ✓ | ✓ | ✓ |
-| api-security-testing |  | ✓ | ✓ | ✓ | ✓ |
-| application-security-testing |  | ✓ | ✓ | ✓ | ✓ |
+| api-security-testing | ✓ |  | ✓ | ✓ |  |
+| application-security-testing | ✓ |  | ✓ | ✓ |  |
 | artifact-emulator |  |  |  | ✓ |  |
 | automation |  |  | ✓ |  |  |
 | built-in-browser | ✓ |  |  | ✓ |  |
 | capacity |  |  |  | ✓ |  |
 | chrome-browser | ✓ |  |  | ✓ |  |
-| ci-security-scanning-with-strix |  | ✓ | ✓ | ✓ | ✓ |
+| ci-security-scanning-with-strix | ✓ |  | ✓ | ✓ |  |
 | codebase-design | ✓ | ✓ | ✓ | ✓ | ✓ |
 | computer-use | ✓ |  |  | ✓ |  |
 | conversations |  |  | ✓ |  |  |
@@ -148,20 +148,20 @@ Codex plugins disabled: claude-mem@thedotmack
 | customize |  |  |  | ✓ |  |
 | customize-opencode |  |  |  | ✓ |  |
 | debugging-and-error-recovery | ✓ | ✓ | ✓ | ✓ | ✓ |
-| deep-research | ✓ | ✓ | ✓ | ✓ | ✓ |
+| deep-research | ✓ |  | ✓ | ✓ |  |
 | deploy-model |  |  |  | ✓ |  |
 | deprecation-and-migration | ✓ | ✓ | ✓ | ✓ | ✓ |
 | diagnosing-bugs | ✓ | ✓ | ✓ | ✓ | ✓ |
-| doc-coauthoring | ✓ | ✓ | ✓ | ✓ | ✓ |
+| doc-coauthoring | ✓ |  | ✓ | ✓ |  |
 | docs | ✓ |  |  | ✓ |  |
 | document_deliverables |  |  | ✓ |  |  |
-| docx | ✓ | ✓ | ✓ | ✓ | ✓ |
+| docx | ✓ |  | ✓ | ✓ |  |
 | explainer-video | ✓ | ✓ | ✓ | ✓ | ✓ |
-| ffmpeg-skill | ✓ | ✓ | ✓ | ✓ | ✓ |
-| find-security-vulnerabilities-in-code |  | ✓ | ✓ | ✓ | ✓ |
+| ffmpeg-skill | ✓ |  | ✓ | ✓ |  |
+| find-security-vulnerabilities-in-code | ✓ |  | ✓ | ✓ |  |
 | find-skills | ✓ | ✓ | ✓ | ✓ | ✓ |
 | finetuning |  |  |  | ✓ |  |
-| fix-security-vulnerabilities-with-strix |  | ✓ | ✓ | ✓ | ✓ |
+| fix-security-vulnerabilities-with-strix | ✓ |  | ✓ | ✓ |  |
 | generative_ui |  |  | ✓ |  |  |
 | google-workspace | ✓ |  |  | ✓ |  |
 | hf-cli | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -172,8 +172,8 @@ Codex plugins disabled: claude-mem@thedotmack
 | iphone-widget-builder | ✓ |  |  | ✓ |  |
 | last30days | ✓ | ✓ | ✓ | ✓ | ✓ |
 | learn | ✓ |  |  | ✓ |  |
-| level6-assignment-coach | ✓ | ✓ | ✓ | ✓ | ✓ |
-| managed-pentesting-with-strix |  | ✓ | ✓ | ✓ | ✓ |
+| level6-assignment-coach | ✓ |  | ✓ | ✓ |  |
+| managed-pentesting-with-strix | ✓ | ✓ | ✓ | ✓ | ✓ |
 | match-settings-to-the-task |  | ✓ |  |  |  |
 | mcp-app-development |  |  | ✓ |  |  |
 | memory |  |  | ✓ |  |  |
@@ -188,12 +188,12 @@ Codex plugins disabled: claude-mem@thedotmack
 | observability-and-instrumentation | ✓ | ✓ | ✓ | ✓ | ✓ |
 | openai-docs |  | ✓ |  |  |  |
 | opencodejson-free-model-relist |  |  |  | ✓ |  |
-| owasp-top-10-testing |  | ✓ | ✓ | ✓ | ✓ |
-| pdf | ✓ | ✓ | ✓ | ✓ | ✓ |
-| penetration-testing-with-strix |  | ✓ | ✓ | ✓ | ✓ |
+| owasp-top-10-testing | ✓ |  | ✓ | ✓ |  |
+| pdf | ✓ |  | ✓ | ✓ |  |
+| penetration-testing-with-strix | ✓ |  | ✓ | ✓ |  |
 | permissioned-github |  |  | ✓ |  |  |
 | plugin |  |  | ✓ |  |  |
-| pptx | ✓ | ✓ | ✓ | ✓ | ✓ |
+| pptx | ✓ |  | ✓ | ✓ |  |
 | preset |  |  |  | ✓ |  |
 | review-agent |  | ✓ |  |  |  |
 | run-workflow |  |  | ✓ |  |  |
@@ -210,10 +210,10 @@ Codex plugins disabled: claude-mem@thedotmack
 | theme |  |  | ✓ |  |  |
 | ui-plugin-navigation |  |  | ✓ |  |  |
 | ui-ux-pro-max | ✓ | ✓ | ✓ | ✓ | ✓ |
-| watch | ✓ | ✓ | ✓ | ✓ | ✓ |
-| web-app-penetration-testing |  | ✓ | ✓ | ✓ | ✓ |
-| web-artifacts-builder | ✓ | ✓ | ✓ | ✓ | ✓ |
-| xlsx | ✓ | ✓ | ✓ | ✓ | ✓ |
+| watch | ✓ |  | ✓ | ✓ |  |
+| web-app-penetration-testing | ✓ |  | ✓ | ✓ |  |
+| web-artifacts-builder | ✓ |  | ✓ | ✓ |  |
+| xlsx | ✓ |  | ✓ | ✓ |  |
 
 ### vercel (47)
 
@@ -271,41 +271,41 @@ Codex plugins disabled: claude-mem@thedotmack
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| account-context | ✓ | ✓ | ✓ | ✓ | ✓ |
-| account-plan | ✓ | ✓ | ✓ | ✓ | ✓ |
-| account-research | ✓ | ✓ | ✓ | ✓ | ✓ |
-| account-tiering | ✓ | ✓ | ✓ | ✓ | ✓ |
-| call-prep | ✓ | ✓ | ✓ | ✓ | ✓ |
-| call-summary | ✓ | ✓ | ✓ | ✓ | ✓ |
-| close-plan | ✓ | ✓ | ✓ | ✓ | ✓ |
-| competitive-intelligence | ✓ | ✓ | ✓ | ✓ | ✓ |
-| create-an-asset | ✓ | ✓ | ✓ | ✓ | ✓ |
-| crm-hygiene-check | ✓ | ✓ | ✓ | ✓ | ✓ |
-| customer-health | ✓ | ✓ | ✓ | ✓ | ✓ |
-| customer-voice | ✓ | ✓ | ✓ | ✓ | ✓ |
-| daily-briefing | ✓ | ✓ | ✓ | ✓ | ✓ |
-| deal-advance-gap | ✓ | ✓ | ✓ | ✓ | ✓ |
-| deal-review | ✓ | ✓ | ✓ | ✓ | ✓ |
-| deal-signals | ✓ | ✓ | ✓ | ✓ | ✓ |
-| deal-slip-scenario | ✓ | ✓ | ✓ | ✓ | ✓ |
-| draft-outreach | ✓ | ✓ | ✓ | ✓ | ✓ |
-| end-of-day | ✓ | ✓ | ✓ | ✓ | ✓ |
-| expansion-whitespace | ✓ | ✓ | ✓ | ✓ | ✓ |
-| forecast | ✓ | ✓ | ✓ | ✓ | ✓ |
-| handle-objection | ✓ | ✓ | ✓ | ✓ | ✓ |
-| inbox-sweep | ✓ | ✓ | ✓ | ✓ | ✓ |
-| lead-triage | ✓ | ✓ | ✓ | ✓ | ✓ |
-| log-activity | ✓ | ✓ | ✓ | ✓ | ✓ |
-| pipeline-review | ✓ | ✓ | ✓ | ✓ | ✓ |
-| renewal-radar | ✓ | ✓ | ✓ | ✓ | ✓ |
-| rep-context | ✓ | ✓ | ✓ | ✓ | ✓ |
-| route-lead | ✓ | ✓ | ✓ | ✓ | ✓ |
-| schedule-meeting | ✓ | ✓ | ✓ | ✓ | ✓ |
-| stakeholder-map | ✓ | ✓ | ✓ | ✓ | ✓ |
-| team-pipeline | ✓ | ✓ | ✓ | ✓ | ✓ |
-| update-opportunity | ✓ | ✓ | ✓ | ✓ | ✓ |
-| weekly-wrap | ✓ | ✓ | ✓ | ✓ | ✓ |
-| win-loss-review | ✓ | ✓ | ✓ | ✓ | ✓ |
+| account-context | ✓ |  | ✓ | ✓ |  |
+| account-plan | ✓ |  | ✓ | ✓ |  |
+| account-research | ✓ |  | ✓ | ✓ |  |
+| account-tiering | ✓ |  | ✓ | ✓ |  |
+| call-prep | ✓ |  | ✓ | ✓ |  |
+| call-summary | ✓ |  | ✓ | ✓ |  |
+| close-plan | ✓ |  | ✓ | ✓ |  |
+| competitive-intelligence | ✓ |  | ✓ | ✓ |  |
+| create-an-asset | ✓ |  | ✓ | ✓ |  |
+| crm-hygiene-check | ✓ |  | ✓ | ✓ |  |
+| customer-health | ✓ |  | ✓ | ✓ |  |
+| customer-voice | ✓ |  | ✓ | ✓ |  |
+| daily-briefing | ✓ |  | ✓ | ✓ |  |
+| deal-advance-gap | ✓ |  | ✓ | ✓ |  |
+| deal-review | ✓ |  | ✓ | ✓ |  |
+| deal-signals | ✓ |  | ✓ | ✓ |  |
+| deal-slip-scenario | ✓ |  | ✓ | ✓ |  |
+| draft-outreach | ✓ |  | ✓ | ✓ |  |
+| end-of-day | ✓ |  | ✓ | ✓ |  |
+| expansion-whitespace | ✓ |  | ✓ | ✓ |  |
+| forecast | ✓ |  | ✓ | ✓ |  |
+| handle-objection | ✓ |  | ✓ | ✓ |  |
+| inbox-sweep | ✓ |  | ✓ | ✓ |  |
+| lead-triage | ✓ |  | ✓ | ✓ |  |
+| log-activity | ✓ |  | ✓ | ✓ |  |
+| pipeline-review | ✓ |  | ✓ | ✓ |  |
+| renewal-radar | ✓ |  | ✓ | ✓ |  |
+| rep-context | ✓ |  | ✓ | ✓ |  |
+| route-lead | ✓ |  | ✓ | ✓ |  |
+| schedule-meeting | ✓ |  | ✓ | ✓ |  |
+| stakeholder-map | ✓ |  | ✓ | ✓ |  |
+| team-pipeline | ✓ |  | ✓ | ✓ |  |
+| update-opportunity | ✓ |  | ✓ | ✓ |  |
+| weekly-wrap | ✓ |  | ✓ | ✓ |  |
+| win-loss-review | ✓ |  | ✓ | ✓ |  |
 
 ### claude-mem (34)
 
@@ -350,27 +350,27 @@ Codex plugins disabled: claude-mem@thedotmack
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| agent-onboarding | ✓ | ✓ | ✓ | ✓ | ✓ |
-| brand-listening | ✓ | ✓ | ✓ | ✓ | ✓ |
-| brd-browser-debug | ✓ | ✓ | ✓ | ✓ | ✓ |
-| bright-data-best-practices | ✓ | ✓ | ✓ | ✓ | ✓ |
-| bright-data-mcp | ✓ | ✓ | ✓ | ✓ | ✓ |
-| brightdata-cli | ✓ | ✓ | ✓ | ✓ | ✓ |
-| competitive-intel | ✓ | ✓ | ✓ | ✓ | ✓ |
-| data-feeds | ✓ | ✓ | ✓ | ✓ | ✓ |
-| design-mirror | ✓ | ✓ | ✓ | ✓ | ✓ |
-| discover-api | ✓ | ✓ | ✓ | ✓ | ✓ |
-| js-sdk-best-practices | ✓ | ✓ | ✓ | ✓ | ✓ |
-| live-research | ✓ | ✓ | ✓ | ✓ | ✓ |
-| price-comparison | ✓ | ✓ | ✓ | ✓ | ✓ |
-| proxy | ✓ | ✓ | ✓ | ✓ | ✓ |
-| python-sdk-best-practices | ✓ | ✓ | ✓ | ✓ | ✓ |
-| rag-pipeline | ✓ | ✓ | ✓ | ✓ | ✓ |
-| scrape | ✓ | ✓ | ✓ | ✓ | ✓ |
-| scraper-builder | ✓ | ✓ | ✓ | ✓ | ✓ |
-| scraper-studio | ✓ | ✓ | ✓ | ✓ | ✓ |
-| search | ✓ | ✓ | ✓ | ✓ | ✓ |
-| seo-audit | ✓ | ✓ | ✓ | ✓ | ✓ |
+| agent-onboarding | ✓ |  | ✓ | ✓ |  |
+| brand-listening | ✓ |  | ✓ | ✓ |  |
+| brd-browser-debug | ✓ |  | ✓ | ✓ |  |
+| bright-data-best-practices | ✓ |  | ✓ | ✓ |  |
+| bright-data-mcp | ✓ |  | ✓ | ✓ |  |
+| brightdata-cli | ✓ |  | ✓ | ✓ |  |
+| competitive-intel | ✓ |  | ✓ | ✓ |  |
+| data-feeds | ✓ |  | ✓ | ✓ |  |
+| design-mirror | ✓ |  | ✓ | ✓ |  |
+| discover-api | ✓ |  | ✓ | ✓ |  |
+| js-sdk-best-practices | ✓ |  | ✓ | ✓ |  |
+| live-research | ✓ |  | ✓ | ✓ |  |
+| price-comparison | ✓ |  | ✓ | ✓ |  |
+| proxy | ✓ |  | ✓ | ✓ |  |
+| python-sdk-best-practices | ✓ |  | ✓ | ✓ |  |
+| rag-pipeline | ✓ |  | ✓ | ✓ |  |
+| scrape | ✓ |  | ✓ | ✓ |  |
+| scraper-builder | ✓ |  | ✓ | ✓ |  |
+| scraper-studio | ✓ |  | ✓ | ✓ |  |
+| search | ✓ |  | ✓ | ✓ |  |
+| seo-audit | ✓ |  | ✓ | ✓ |  |
 
 ### openai-templates (20)
 
@@ -425,63 +425,63 @@ Codex plugins disabled: claude-mem@thedotmack
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| canva-agent-guide | ✓ | ✓ | ✓ | ✓ | ✓ |
+| canva-agent-guide | ✓ |  | ✓ | ✓ |  |
 | canva-apply-brand | ✓ | ✓ | ✓ | ✓ |  |
-| canva-autofill | ✓ | ✓ | ✓ | ✓ | ✓ |
-| canva-brand-check | ✓ | ✓ | ✓ | ✓ | ✓ |
-| canva-bulk-create | ✓ | ✓ | ✓ | ✓ | ✓ |
-| canva-cli | ✓ | ✓ | ✓ | ✓ | ✓ |
-| canva-create-flyer | ✓ | ✓ | ✓ | ✓ | ✓ |
-| canva-design-feedback | ✓ | ✓ | ✓ | ✓ | ✓ |
-| canva-edit-design | ✓ | ✓ | ✓ | ✓ | ✓ |
-| canva-implement-feedback | ✓ | ✓ | ✓ | ✓ | ✓ |
+| canva-autofill | ✓ |  | ✓ | ✓ |  |
+| canva-brand-check | ✓ |  | ✓ | ✓ |  |
+| canva-bulk-create | ✓ |  | ✓ | ✓ |  |
+| canva-cli | ✓ |  | ✓ | ✓ |  |
+| canva-create-flyer | ✓ |  | ✓ | ✓ |  |
+| canva-design-feedback | ✓ |  | ✓ | ✓ |  |
+| canva-edit-design | ✓ |  | ✓ | ✓ |  |
+| canva-implement-feedback | ✓ |  | ✓ | ✓ |  |
 | canva-instagram-post | ✓ | ✓ | ✓ |  |  |
-| canva-product-ad | ✓ | ✓ | ✓ | ✓ | ✓ |
-| canva-resize-for-social-media | ✓ | ✓ | ✓ | ✓ | ✓ |
+| canva-product-ad | ✓ |  | ✓ | ✓ |  |
+| canva-resize-for-social-media | ✓ |  | ✓ | ✓ |  |
 | canva-social-media-campaign | ✓ | ✓ | ✓ |  |  |
-| canva-template-autofill-setup | ✓ | ✓ | ✓ | ✓ | ✓ |
+| canva-template-autofill-setup | ✓ |  | ✓ | ✓ |  |
 | canva-thumbnail-maker | ✓ | ✓ | ✓ |  |  |
 
 ### datarobot (16)
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| datarobot-agent-assist | ✓ | ✓ | ✓ | ✓ | ✓ |
+| datarobot-agent-assist | ✓ |  | ✓ | ✓ |  |
 | datarobot-agent-assist-build |  |  |  | ✓ |  |
 | datarobot-agent-assist-simulate |  |  |  | ✓ |  |
-| datarobot-agent-llm-selection | ✓ | ✓ | ✓ | ✓ | ✓ |
-| datarobot-app-framework-cicd | ✓ | ✓ | ✓ | ✓ | ✓ |
-| datarobot-data-preparation | ✓ | ✓ | ✓ | ✓ | ✓ |
-| datarobot-discover | ✓ | ✓ | ✓ | ✓ | ✓ |
-| datarobot-external-agent-monitoring | ✓ | ✓ | ✓ | ✓ | ✓ |
-| datarobot-feature-engineering | ✓ | ✓ | ✓ | ✓ | ✓ |
-| datarobot-model-deployment | ✓ | ✓ | ✓ | ✓ | ✓ |
-| datarobot-model-explainability | ✓ | ✓ | ✓ | ✓ | ✓ |
-| datarobot-model-monitoring | ✓ | ✓ | ✓ | ✓ | ✓ |
-| datarobot-model-training | ✓ | ✓ | ✓ | ✓ | ✓ |
-| datarobot-predictions | ✓ | ✓ | ✓ | ✓ | ✓ |
-| datarobot-setup | ✓ | ✓ | ✓ | ✓ | ✓ |
-| datarobot-workload-api | ✓ | ✓ | ✓ | ✓ | ✓ |
+| datarobot-agent-llm-selection | ✓ |  | ✓ | ✓ |  |
+| datarobot-app-framework-cicd | ✓ |  | ✓ | ✓ |  |
+| datarobot-data-preparation | ✓ |  | ✓ | ✓ |  |
+| datarobot-discover | ✓ |  | ✓ | ✓ |  |
+| datarobot-external-agent-monitoring | ✓ |  | ✓ | ✓ |  |
+| datarobot-feature-engineering | ✓ |  | ✓ | ✓ |  |
+| datarobot-model-deployment | ✓ |  | ✓ | ✓ |  |
+| datarobot-model-explainability | ✓ |  | ✓ | ✓ |  |
+| datarobot-model-monitoring | ✓ |  | ✓ | ✓ |  |
+| datarobot-model-training | ✓ |  | ✓ | ✓ |  |
+| datarobot-predictions | ✓ |  | ✓ | ✓ |  |
+| datarobot-setup | ✓ |  | ✓ | ✓ |  |
+| datarobot-workload-api | ✓ |  | ✓ | ✓ |  |
 
 ### adobe (15)
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| adobe | ✓ | ✓ | ✓ | ✓ | ✓ |
-| adobe-anydocx | ✓ | ✓ | ✓ | ✓ | ✓ |
-| adobe-anyexcel | ✓ | ✓ | ✓ | ✓ | ✓ |
-| adobe-anypdf | ✓ | ✓ | ✓ | ✓ | ✓ |
-| adobe-anypptx | ✓ | ✓ | ✓ | ✓ | ✓ |
-| adobe-batch-edit-photos | ✓ | ✓ | ✓ | ✓ | ✓ |
-| adobe-create-pdfs-from-data | ✓ | ✓ | ✓ | ✓ | ✓ |
-| adobe-create-social-variations | ✓ | ✓ | ✓ | ✓ | ✓ |
-| adobe-design-from-template | ✓ | ✓ | ✓ | ✓ | ✓ |
-| adobe-design-to-pdf | ✓ | ✓ | ✓ | ✓ | ✓ |
-| adobe-document-review | ✓ | ✓ | ✓ | ✓ | ✓ |
-| adobe-edit-quick-cut | ✓ | ✓ | ✓ | ✓ | ✓ |
-| adobe-fonts | ✓ | ✓ | ✓ | ✓ | ✓ |
-| adobe-resize-photos-and-videos | ✓ | ✓ | ✓ | ✓ | ✓ |
-| adobe-retouch-portraits | ✓ | ✓ | ✓ | ✓ | ✓ |
+| adobe | ✓ |  | ✓ | ✓ |  |
+| adobe-anydocx | ✓ |  | ✓ | ✓ |  |
+| adobe-anyexcel | ✓ |  | ✓ | ✓ |  |
+| adobe-anypdf | ✓ |  | ✓ | ✓ |  |
+| adobe-anypptx | ✓ |  | ✓ | ✓ |  |
+| adobe-batch-edit-photos | ✓ |  | ✓ | ✓ |  |
+| adobe-create-pdfs-from-data | ✓ |  | ✓ | ✓ |  |
+| adobe-create-social-variations | ✓ |  | ✓ | ✓ |  |
+| adobe-design-from-template | ✓ |  | ✓ | ✓ |  |
+| adobe-design-to-pdf | ✓ |  | ✓ | ✓ |  |
+| adobe-document-review | ✓ |  | ✓ | ✓ |  |
+| adobe-edit-quick-cut | ✓ |  | ✓ | ✓ |  |
+| adobe-fonts | ✓ |  | ✓ | ✓ |  |
+| adobe-resize-photos-and-videos | ✓ |  | ✓ | ✓ |  |
+| adobe-retouch-portraits | ✓ |  | ✓ | ✓ |  |
 
 ### superpowers (15)
 
@@ -523,45 +523,45 @@ Codex plugins disabled: claude-mem@thedotmack
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| analyze | ✓ | ✓ | ✓ | ✓ | ✓ |
-| build-dashboard | ✓ | ✓ | ✓ | ✓ | ✓ |
-| create-viz | ✓ | ✓ | ✓ | ✓ | ✓ |
-| data-context-extractor | ✓ | ✓ | ✓ | ✓ | ✓ |
-| data-visualization | ✓ | ✓ | ✓ | ✓ | ✓ |
-| explore-data | ✓ | ✓ | ✓ | ✓ | ✓ |
-| sql-queries | ✓ | ✓ | ✓ | ✓ | ✓ |
-| statistical-analysis | ✓ | ✓ | ✓ | ✓ | ✓ |
-| validate-data | ✓ | ✓ | ✓ | ✓ | ✓ |
-| write-query | ✓ | ✓ | ✓ | ✓ | ✓ |
+| analyze | ✓ |  | ✓ | ✓ |  |
+| build-dashboard | ✓ |  | ✓ | ✓ |  |
+| create-viz | ✓ |  | ✓ | ✓ |  |
+| data-context-extractor | ✓ |  | ✓ | ✓ |  |
+| data-visualization | ✓ |  | ✓ | ✓ |  |
+| explore-data | ✓ |  | ✓ | ✓ |  |
+| sql-queries | ✓ |  | ✓ | ✓ |  |
+| statistical-analysis | ✓ |  | ✓ | ✓ |  |
+| validate-data | ✓ |  | ✓ | ✓ |  |
+| write-query | ✓ |  | ✓ | ✓ |  |
 
 ### searchfit-seo (10)
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| ai-visibility | ✓ | ✓ | ✓ | ✓ | ✓ |
-| broken-links | ✓ | ✓ | ✓ | ✓ | ✓ |
-| content-brief | ✓ | ✓ | ✓ | ✓ | ✓ |
-| content-strategy | ✓ | ✓ | ✓ | ✓ | ✓ |
-| content-translation | ✓ | ✓ | ✓ | ✓ | ✓ |
-| internal-linking | ✓ | ✓ | ✓ | ✓ | ✓ |
-| keyword-clustering | ✓ | ✓ | ✓ | ✓ | ✓ |
-| on-page-seo | ✓ | ✓ | ✓ | ✓ | ✓ |
-| schema-markup | ✓ | ✓ | ✓ | ✓ | ✓ |
-| technical-seo | ✓ | ✓ | ✓ | ✓ | ✓ |
+| ai-visibility | ✓ |  | ✓ | ✓ |  |
+| broken-links | ✓ |  | ✓ | ✓ |  |
+| content-brief | ✓ |  | ✓ | ✓ |  |
+| content-strategy | ✓ |  | ✓ | ✓ |  |
+| content-translation | ✓ |  | ✓ | ✓ |  |
+| internal-linking | ✓ |  | ✓ | ✓ |  |
+| keyword-clustering | ✓ |  | ✓ | ✓ |  |
+| on-page-seo | ✓ |  | ✓ | ✓ |  |
+| schema-markup | ✓ |  | ✓ | ✓ |  |
+| technical-seo | ✓ |  | ✓ | ✓ |  |
 
 ### engineering (9)
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| architecture | ✓ | ✓ | ✓ | ✓ | ✓ |
-| code-review | ✓ | ✓ | ✓ | ✓ | ✓ |
-| debug | ✓ | ✓ | ✓ | ✓ | ✓ |
-| deploy-checklist | ✓ | ✓ | ✓ | ✓ | ✓ |
-| documentation | ✓ | ✓ | ✓ | ✓ | ✓ |
-| incident-response | ✓ | ✓ | ✓ | ✓ | ✓ |
-| system-design | ✓ | ✓ | ✓ | ✓ | ✓ |
-| tech-debt | ✓ | ✓ | ✓ | ✓ | ✓ |
-| testing-strategy | ✓ | ✓ | ✓ | ✓ | ✓ |
+| architecture | ✓ |  | ✓ | ✓ |  |
+| code-review | ✓ |  | ✓ | ✓ |  |
+| debug | ✓ |  | ✓ | ✓ |  |
+| deploy-checklist | ✓ |  | ✓ | ✓ |  |
+| documentation | ✓ |  | ✓ | ✓ |  |
+| incident-response | ✓ |  | ✓ | ✓ |  |
+| system-design | ✓ |  | ✓ | ✓ |  |
+| tech-debt | ✓ |  | ✓ | ✓ |  |
+| testing-strategy | ✓ |  | ✓ | ✓ |  |
 
 ### gitnexus (9)
 
@@ -587,23 +587,23 @@ Codex plugins disabled: claude-mem@thedotmack
 | hyperframes-registry | ✓ | ✓ | ✓ | ✓ | ✓ |
 | media-use | ✓ | ✓ | ✓ | ✓ | ✓ |
 | remotion-to-hyperframes | ✓ | ✓ | ✓ | ✓ | ✓ |
-| reverse-any-video | ✓ | ✓ | ✓ | ✓ | ✓ |
+| reverse-any-video | ✓ |  | ✓ | ✓ |  |
 | slideshow | ✓ | ✓ | ✓ | ✓ | ✓ |
-| style-sampling | ✓ | ✓ | ✓ | ✓ | ✓ |
+| style-sampling | ✓ |  | ✓ | ✓ |  |
 
 ### operations (9)
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| capacity-plan | ✓ | ✓ | ✓ | ✓ | ✓ |
-| change-request | ✓ | ✓ | ✓ | ✓ | ✓ |
-| compliance-tracking | ✓ | ✓ | ✓ | ✓ | ✓ |
-| process-doc | ✓ | ✓ | ✓ | ✓ | ✓ |
-| process-optimization | ✓ | ✓ | ✓ | ✓ | ✓ |
-| risk-assessment | ✓ | ✓ | ✓ | ✓ | ✓ |
-| runbook | ✓ | ✓ | ✓ | ✓ | ✓ |
-| status-report | ✓ | ✓ | ✓ | ✓ | ✓ |
-| vendor-review | ✓ | ✓ | ✓ | ✓ | ✓ |
+| capacity-plan | ✓ |  | ✓ | ✓ |  |
+| change-request | ✓ |  | ✓ | ✓ |  |
+| compliance-tracking | ✓ |  | ✓ | ✓ |  |
+| process-doc | ✓ |  | ✓ | ✓ |  |
+| process-optimization | ✓ |  | ✓ | ✓ |  |
+| risk-assessment | ✓ |  | ✓ | ✓ |  |
+| runbook | ✓ |  | ✓ | ✓ |  |
+| status-report | ✓ |  | ✓ | ✓ |  |
+| vendor-review | ✓ |  | ✓ | ✓ |  |
 
 ### animatedwebs (7)
 
@@ -621,25 +621,25 @@ Codex plugins disabled: claude-mem@thedotmack
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| accessibility-review | ✓ | ✓ | ✓ | ✓ | ✓ |
-| design-critique | ✓ | ✓ | ✓ | ✓ | ✓ |
-| design-handoff | ✓ | ✓ | ✓ | ✓ | ✓ |
+| accessibility-review | ✓ |  | ✓ | ✓ |  |
+| design-critique | ✓ |  | ✓ | ✓ |  |
+| design-handoff | ✓ |  | ✓ | ✓ |  |
 | design-system | ✓ |  |  |  |  |
-| research-synthesis | ✓ | ✓ | ✓ | ✓ | ✓ |
-| user-research | ✓ | ✓ | ✓ | ✓ | ✓ |
-| ux-copy | ✓ | ✓ | ✓ | ✓ | ✓ |
+| research-synthesis | ✓ |  | ✓ | ✓ |  |
+| user-research | ✓ |  | ✓ | ✓ |  |
+| ux-copy | ✓ |  | ✓ | ✓ |  |
 
 ### marketing (7)
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| brand-review | ✓ | ✓ | ✓ | ✓ | ✓ |
-| campaign-plan | ✓ | ✓ | ✓ | ✓ | ✓ |
-| competitive-brief | ✓ | ✓ | ✓ | ✓ | ✓ |
-| content-creation | ✓ | ✓ | ✓ | ✓ | ✓ |
-| draft-content | ✓ | ✓ | ✓ | ✓ | ✓ |
-| email-sequence | ✓ | ✓ | ✓ | ✓ | ✓ |
-| performance-report | ✓ | ✓ | ✓ | ✓ | ✓ |
+| brand-review | ✓ |  | ✓ | ✓ |  |
+| campaign-plan | ✓ |  | ✓ | ✓ |  |
+| competitive-brief | ✓ |  | ✓ | ✓ |  |
+| content-creation | ✓ |  | ✓ | ✓ |  |
+| draft-content | ✓ |  | ✓ | ✓ |  |
+| email-sequence | ✓ |  | ✓ | ✓ |  |
+| performance-report | ✓ |  | ✓ | ✓ |  |
 
 ### ponytail (7)
 
@@ -657,58 +657,58 @@ Codex plugins disabled: claude-mem@thedotmack
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| metrics-review | ✓ | ✓ | ✓ | ✓ | ✓ |
-| product-brainstorming | ✓ | ✓ | ✓ | ✓ | ✓ |
-| roadmap-update | ✓ | ✓ | ✓ | ✓ | ✓ |
-| sprint-planning | ✓ | ✓ | ✓ | ✓ | ✓ |
-| stakeholder-update | ✓ | ✓ | ✓ | ✓ | ✓ |
-| synthesize-research | ✓ | ✓ | ✓ | ✓ | ✓ |
-| write-spec | ✓ | ✓ | ✓ | ✓ | ✓ |
+| metrics-review | ✓ |  | ✓ | ✓ |  |
+| product-brainstorming | ✓ |  | ✓ | ✓ |  |
+| roadmap-update | ✓ |  | ✓ | ✓ |  |
+| sprint-planning | ✓ |  | ✓ | ✓ |  |
+| stakeholder-update | ✓ |  | ✓ | ✓ |  |
+| synthesize-research | ✓ |  | ✓ | ✓ |  |
+| write-spec | ✓ |  | ✓ | ✓ |  |
 
 ### product-tracking-skills (7)
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| product-tracking-audit-current-tracking | ✓ | ✓ | ✓ | ✓ | ✓ |
-| product-tracking-business-case | ✓ | ✓ | ✓ | ✓ | ✓ |
-| product-tracking-design-tracking-plan | ✓ | ✓ | ✓ | ✓ | ✓ |
-| product-tracking-generate-implementation-guide | ✓ | ✓ | ✓ | ✓ | ✓ |
-| product-tracking-implement-tracking | ✓ | ✓ | ✓ | ✓ | ✓ |
-| product-tracking-instrument-new-feature | ✓ | ✓ | ✓ | ✓ | ✓ |
-| product-tracking-model-product | ✓ | ✓ | ✓ | ✓ | ✓ |
+| product-tracking-audit-current-tracking | ✓ |  | ✓ | ✓ |  |
+| product-tracking-business-case | ✓ |  | ✓ | ✓ |  |
+| product-tracking-design-tracking-plan | ✓ |  | ✓ | ✓ |  |
+| product-tracking-generate-implementation-guide | ✓ |  | ✓ | ✓ |  |
+| product-tracking-implement-tracking | ✓ |  | ✓ | ✓ |  |
+| product-tracking-instrument-new-feature | ✓ |  | ✓ | ✓ |  |
+| product-tracking-model-product | ✓ |  | ✓ | ✓ |  |
 
 ### bio-research (6)
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| instrument-data-to-allotrope | ✓ | ✓ | ✓ | ✓ | ✓ |
-| nextflow-development | ✓ | ✓ | ✓ | ✓ | ✓ |
-| scientific-problem-selection | ✓ | ✓ | ✓ | ✓ | ✓ |
-| scvi-tools | ✓ | ✓ | ✓ | ✓ | ✓ |
-| single-cell-rna-qc | ✓ | ✓ | ✓ | ✓ | ✓ |
-| start | ✓ | ✓ | ✓ | ✓ | ✓ |
+| instrument-data-to-allotrope | ✓ |  | ✓ | ✓ |  |
+| nextflow-development | ✓ |  | ✓ | ✓ |  |
+| scientific-problem-selection | ✓ |  | ✓ | ✓ |  |
+| scvi-tools | ✓ |  | ✓ | ✓ |  |
+| single-cell-rna-qc | ✓ |  | ✓ | ✓ |  |
+| start | ✓ |  | ✓ | ✓ |  |
 
 ### cast (6)
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| add | ✓ | ✓ | ✓ | ✓ | ✓ |
-| cast | ✓ | ✓ | ✓ | ✓ | ✓ |
-| edit | ✓ | ✓ | ✓ | ✓ | ✓ |
-| list | ✓ | ✓ | ✓ | ✓ | ✓ |
-| open | ✓ | ✓ | ✓ | ✓ | ✓ |
-| remove | ✓ | ✓ | ✓ | ✓ | ✓ |
+| add | ✓ |  | ✓ | ✓ |  |
+| cast | ✓ |  | ✓ | ✓ |  |
+| edit | ✓ |  | ✓ | ✓ |  |
+| list | ✓ |  | ✓ | ✓ |  |
+| open | ✓ |  | ✓ | ✓ |  |
+| remove | ✓ |  | ✓ | ✓ |  |
 
 ### desktop-commander (6)
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| ai-tools-setup | ✓ | ✓ | ✓ | ✓ | ✓ |
-| computer-health-check | ✓ | ✓ | ✓ | ✓ | ✓ |
-| desktop-commander-overview | ✓ | ✓ | ✓ | ✓ | ✓ |
-| knowledge-base | ✓ | ✓ | ✓ | ✓ | ✓ |
-| obsidian-vault | ✓ | ✓ | ✓ | ✓ | ✓ |
-| terminal | ✓ | ✓ | ✓ | ✓ | ✓ |
+| ai-tools-setup | ✓ |  | ✓ | ✓ |  |
+| computer-health-check | ✓ |  | ✓ | ✓ |  |
+| desktop-commander-overview | ✓ |  | ✓ | ✓ |  |
+| knowledge-base | ✓ |  | ✓ | ✓ |  |
+| obsidian-vault | ✓ |  | ✓ | ✓ |  |
+| terminal | ✓ |  | ✓ | ✓ |  |
 
 ### caveman (5)
 
@@ -744,10 +744,10 @@ Codex plugins disabled: claude-mem@thedotmack
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| digest | ✓ | ✓ | ✓ | ✓ | ✓ |
-| knowledge-synthesis | ✓ | ✓ | ✓ | ✓ | ✓ |
-| search-strategy | ✓ | ✓ | ✓ | ✓ | ✓ |
-| source-management | ✓ | ✓ | ✓ | ✓ | ✓ |
+| digest | ✓ |  | ✓ | ✓ |  |
+| knowledge-synthesis | ✓ |  | ✓ | ✓ |  |
+| search-strategy | ✓ |  | ✓ | ✓ |  |
+| source-management | ✓ |  | ✓ | ✓ |  |
 
 ### github (4)
 
@@ -770,9 +770,9 @@ Codex plugins disabled: claude-mem@thedotmack
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| memory-management | ✓ | ✓ | ✓ | ✓ | ✓ |
-| task-management | ✓ | ✓ | ✓ | ✓ | ✓ |
-| update | ✓ | ✓ | ✓ | ✓ | ✓ |
+| memory-management | ✓ |  | ✓ | ✓ |  |
+| task-management | ✓ |  | ✓ | ✓ |  |
+| update | ✓ |  | ✓ | ✓ |  |
 
 ### work-pets (3)
 
@@ -807,7 +807,7 @@ Codex plugins disabled: claude-mem@thedotmack
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| ai-firstify | ✓ | ✓ | ✓ | ✓ | ✓ |
+| ai-firstify | ✓ |  | ✓ | ✓ |  |
 
 ### claude-code-setup (1)
 
@@ -825,7 +825,7 @@ Codex plugins disabled: claude-mem@thedotmack
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| view-pdf | ✓ | ✓ | ✓ | ✓ | ✓ |
+| view-pdf | ✓ |  | ✓ | ✓ |  |
 
 ### plugin-management (1)
 
@@ -837,7 +837,7 @@ Codex plugins disabled: claude-mem@thedotmack
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| postiz | ✓ | ✓ | ✓ | ✓ | ✓ |
+| postiz | ✓ |  | ✓ | ✓ |  |
 
 ### render-visual-skill (1)
 
