@@ -7,16 +7,16 @@ Not counted: marketplace catalogs, trash, backups, staging folders. ChatGPT web/
 
 | | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| Unique skills | 412 | 443 | 390 | 366 | 261 |
+| Unique skills | 404 | 440 | 388 | 364 | 257 |
 
 ## By family
 
 | Family | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| standalone / built-in | 52 | 50 | 63 | 60 | 43 |
+| standalone / built-in | 42 | 47 | 62 | 59 | 40 |
 | vercel | 47 | 47 | 47 | 47 | 1 |
 | sales | 35 | 35 | 35 | 35 | 35 |
-| claude-mem | 31 | 31 | 1 | – | – |
+| claude-mem | 34 | 31 | 1 | – | – |
 | brightdata-plugin | 21 | 21 | 21 | 21 | 21 |
 | openai-templates | – | 20 | – | – | – |
 | figma | 19 | 19 | 19 | 2 | – |
@@ -28,10 +28,11 @@ Not counted: marketplace catalogs, trash, backups, staging folders. ChatGPT web/
 | data | 10 | 10 | 10 | 10 | 10 |
 | searchfit-seo | 10 | 10 | 10 | 10 | 10 |
 | engineering | 9 | 9 | 9 | 9 | 9 |
-| gitnexus | 9 | 9 | 9 | 9 | 9 |
+| gitnexus | – | 9 | 9 | 9 | 9 |
 | hyperframes | 9 | 9 | 9 | 9 | 9 |
 | operations | 9 | 9 | 9 | 9 | 9 |
-| design | 7 | 7 | 7 | 7 | 7 |
+| animatedwebs | 7 | – | – | – | – |
+| design | 7 | 6 | 6 | 6 | 6 |
 | marketing | 7 | 7 | 7 | 7 | 7 |
 | ponytail | 6 | 7 | 7 | 6 | – |
 | product-management | 7 | 7 | 7 | 7 | 7 |
@@ -56,6 +57,8 @@ Not counted: marketplace catalogs, trash, backups, staging folders. ChatGPT web/
 | pdf-viewer | 1 | 1 | 1 | 1 | 1 |
 | plugin-management | – | 1 | – | – | – |
 | postiz | 1 | 1 | 1 | 1 | 1 |
+| render-visual-skill | 1 | – | – | – | – |
+| video-tool | – | 1 | – | – | – |
 | visualize | – | 1 | – | – | – |
 
 ## Plugins
@@ -66,13 +69,14 @@ Not counted: marketplace catalogs, trash, backups, staging folders. ChatGPT web/
 | Claude | claude-code-setup | 1.0.0 | 1 |
 | Claude | claude-code-wakatime | 4.1.2 | 0 |
 | Claude | claude-hud | 0.15.5 | 1 |
-| Claude | claude-mem | 17.4.0 | 31 |
+| Claude | claude-mem | 17.14.1 | 34 |
 | Claude | flightdeck | 0.6.2 | 0 |
 | Claude | hyperframes | 0.9.88 | 9 |
 | Claude | ponytail | 5.3.3 | 6 |
 | Claude | superpowers | 7.0.2 | 15 |
 | Claude (claude.ai sync) | adobe-for-creativity |  | 15 |
 | Claude (claude.ai sync) | ai-firstify |  | 1 |
+| Claude (claude.ai sync) | animatedwebs |  | 7 |
 | Claude (claude.ai sync) | bio-research |  | 6 |
 | Claude (claude.ai sync) | brightdata-plugin |  | 21 |
 | Claude (claude.ai sync) | canva |  | 15 |
@@ -92,6 +96,7 @@ Not counted: marketplace catalogs, trash, backups, staging folders. ChatGPT web/
 | Claude (claude.ai sync) | product-management |  | 8 |
 | Claude (claude.ai sync) | product-tracking-skills |  | 7 |
 | Claude (claude.ai sync) | productivity |  | 4 |
+| Claude (claude.ai sync) | render-visual-skill |  | 1 |
 | Claude (claude.ai sync) | sales |  | 36 |
 | Claude (claude.ai sync) | searchfit-seo |  | 11 |
 | Codex | app-6a05e3b201788191be12b590b43e6ce3 | cached, not in config.toml | 2 |
@@ -108,6 +113,7 @@ Not counted: marketplace catalogs, trash, backups, staging folders. ChatGPT web/
 | Codex | sites | cached, not in config.toml | 2 |
 | Codex | superpowers | in config.toml | 14 |
 | Codex | vercel | cached, not in config.toml | 47 |
+| Codex | video-tool | cached, not in config.toml | 1 |
 | Codex | visualize | cached, not in config.toml | 1 |
 | Codex | work-pets | cached, not in config.toml | 3 |
 | Gemini | antigravity-cli-wakatime |  | 0 |
@@ -118,24 +124,23 @@ Codex plugins disabled: claude-mem@thedotmack
 
 ## Every skill
 
-### standalone / built-in (85)
+### standalone / built-in (86)
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
 | adam-voice-edu-script | ✓ | ✓ | ✓ | ✓ | ✓ |
 | agy-customizations |  |  | ✓ |  |  |
+| android-widget-builder | ✓ |  |  | ✓ |  |
 | antigravity_guide |  |  | ✓ |  |  |
 | api-and-interface-design | ✓ | ✓ | ✓ | ✓ | ✓ |
-| api-security-testing | ✓ | ✓ | ✓ | ✓ | ✓ |
-| application-security-testing | ✓ | ✓ | ✓ | ✓ | ✓ |
+| api-security-testing |  | ✓ | ✓ | ✓ | ✓ |
+| application-security-testing |  | ✓ | ✓ | ✓ | ✓ |
 | artifact-emulator |  |  |  | ✓ |  |
 | automation |  |  | ✓ |  |  |
-| banner-design | ✓ | ✓ | ✓ | ✓ | ✓ |
-| brand | ✓ | ✓ | ✓ | ✓ | ✓ |
 | built-in-browser | ✓ |  |  | ✓ |  |
 | capacity |  |  |  | ✓ |  |
 | chrome-browser | ✓ |  |  | ✓ |  |
-| ci-security-scanning-with-strix | ✓ | ✓ | ✓ | ✓ | ✓ |
+| ci-security-scanning-with-strix |  | ✓ | ✓ | ✓ | ✓ |
 | codebase-design | ✓ | ✓ | ✓ | ✓ | ✓ |
 | computer-use | ✓ |  |  | ✓ |  |
 | conversations |  |  | ✓ |  |  |
@@ -146,30 +151,32 @@ Codex plugins disabled: claude-mem@thedotmack
 | deep-research | ✓ | ✓ | ✓ | ✓ | ✓ |
 | deploy-model |  |  |  | ✓ |  |
 | deprecation-and-migration | ✓ | ✓ | ✓ | ✓ | ✓ |
-| design | ✓ | ✓ | ✓ | ✓ | ✓ |
 | diagnosing-bugs | ✓ | ✓ | ✓ | ✓ | ✓ |
 | doc-coauthoring | ✓ | ✓ | ✓ | ✓ | ✓ |
 | docs | ✓ |  |  | ✓ |  |
 | document_deliverables |  |  | ✓ |  |  |
 | docx | ✓ | ✓ | ✓ | ✓ | ✓ |
+| explainer-video | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ffmpeg-skill | ✓ | ✓ | ✓ | ✓ | ✓ |
-| find-security-vulnerabilities-in-code | ✓ | ✓ | ✓ | ✓ | ✓ |
+| find-security-vulnerabilities-in-code |  | ✓ | ✓ | ✓ | ✓ |
 | find-skills | ✓ | ✓ | ✓ | ✓ | ✓ |
 | finetuning |  |  |  | ✓ |  |
-| fix-security-vulnerabilities-with-strix | ✓ | ✓ | ✓ | ✓ | ✓ |
+| fix-security-vulnerabilities-with-strix |  | ✓ | ✓ | ✓ | ✓ |
 | generative_ui |  |  | ✓ |  |  |
 | google-workspace | ✓ |  |  | ✓ |  |
-| graphify | ✓ | ✓ | ✓ | ✓ | ✓ |
 | hf-cli | ✓ | ✓ | ✓ | ✓ | ✓ |
 | imagegen |  | ✓ |  |  |  |
 | impeccable | ✓ | ✓ | ✓ | ✓ | ✓ |
 | import-memory | ✓ |  |  | ✓ |  |
 | improve-codebase-architecture | ✓ | ✓ | ✓ | ✓ | ✓ |
+| iphone-widget-builder | ✓ |  |  | ✓ |  |
+| last30days | ✓ | ✓ | ✓ | ✓ | ✓ |
 | learn | ✓ |  |  | ✓ |  |
 | level6-assignment-coach | ✓ | ✓ | ✓ | ✓ | ✓ |
-| managed-pentesting-with-strix | ✓ | ✓ | ✓ | ✓ | ✓ |
+| managed-pentesting-with-strix |  | ✓ | ✓ | ✓ | ✓ |
 | match-settings-to-the-task |  | ✓ |  |  |  |
 | mcp-app-development |  |  | ✓ |  |  |
+| memory |  |  | ✓ |  |  |
 | microsoft-foundry | ✓ | ✓ | ✓ | ✓ | ✓ |
 | migrate-agent-settings |  |  | ✓ |  |  |
 | migrate-workflows |  |  | ✓ |  |  |
@@ -181,9 +188,9 @@ Codex plugins disabled: claude-mem@thedotmack
 | observability-and-instrumentation | ✓ | ✓ | ✓ | ✓ | ✓ |
 | openai-docs |  | ✓ |  |  |  |
 | opencodejson-free-model-relist |  |  |  | ✓ |  |
-| owasp-top-10-testing | ✓ | ✓ | ✓ | ✓ | ✓ |
+| owasp-top-10-testing |  | ✓ | ✓ | ✓ | ✓ |
 | pdf | ✓ | ✓ | ✓ | ✓ | ✓ |
-| penetration-testing-with-strix | ✓ | ✓ | ✓ | ✓ | ✓ |
+| penetration-testing-with-strix |  | ✓ | ✓ | ✓ | ✓ |
 | permissioned-github |  |  | ✓ |  |  |
 | plugin |  |  | ✓ |  |  |
 | pptx | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -200,11 +207,11 @@ Codex plugins disabled: claude-mem@thedotmack
 | swarm_narrator |  |  | ✓ |  |  |
 | swarm_pane |  |  | ✓ |  |  |
 | tdd | ✓ | ✓ | ✓ | ✓ | ✓ |
+| theme |  |  | ✓ |  |  |
 | ui-plugin-navigation |  |  | ✓ |  |  |
-| ui-styling | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ui-ux-pro-max | ✓ | ✓ | ✓ | ✓ | ✓ |
 | watch | ✓ | ✓ | ✓ | ✓ | ✓ |
-| web-app-penetration-testing | ✓ | ✓ | ✓ | ✓ | ✓ |
+| web-app-penetration-testing |  | ✓ | ✓ | ✓ | ✓ |
 | web-artifacts-builder | ✓ | ✓ | ✓ | ✓ | ✓ |
 | xlsx | ✓ | ✓ | ✓ | ✓ | ✓ |
 
@@ -300,10 +307,11 @@ Codex plugins disabled: claude-mem@thedotmack
 | weekly-wrap | ✓ | ✓ | ✓ | ✓ | ✓ |
 | win-loss-review | ✓ | ✓ | ✓ | ✓ | ✓ |
 
-### claude-mem (31)
+### claude-mem (34)
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
+| 2026 | ✓ |  |  |  |  |
 | agent-cost-report | ✓ | ✓ |  |  |  |
 | babysit | ✓ | ✓ |  |  |  |
 | backup-setup | ✓ | ✓ |  |  |  |
@@ -315,6 +323,7 @@ Codex plugins disabled: claude-mem@thedotmack
 | codex-setup | ✓ | ✓ |  |  |  |
 | design-is | ✓ | ✓ |  |  |  |
 | do | ✓ | ✓ |  |  |  |
+| gbrain | ✓ |  |  |  |  |
 | handoff | ✓ | ✓ |  |  |  |
 | how-it-works | ✓ | ✓ |  |  |  |
 | knowledge-agent | ✓ | ✓ |  |  |  |
@@ -328,6 +337,7 @@ Codex plugins disabled: claude-mem@thedotmack
 | release | ✓ | ✓ |  |  |  |
 | request-progress | ✓ | ✓ |  |  |  |
 | screenpipe | ✓ | ✓ |  |  |  |
+| set-mode | ✓ |  |  |  |  |
 | smart-explore | ✓ | ✓ |  |  |  |
 | standup | ✓ | ✓ | ✓ |  |  |
 | timeline-report | ✓ | ✓ |  |  |  |
@@ -557,15 +567,15 @@ Codex plugins disabled: claude-mem@thedotmack
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
-| gitnexus-cli | ✓ | ✓ | ✓ | ✓ | ✓ |
-| gitnexus-debugging | ✓ | ✓ | ✓ | ✓ | ✓ |
-| gitnexus-exploring | ✓ | ✓ | ✓ | ✓ | ✓ |
-| gitnexus-guide | ✓ | ✓ | ✓ | ✓ | ✓ |
-| gitnexus-impact-analysis | ✓ | ✓ | ✓ | ✓ | ✓ |
-| gitnexus-pdg-query | ✓ | ✓ | ✓ | ✓ | ✓ |
-| gitnexus-pr-review | ✓ | ✓ | ✓ | ✓ | ✓ |
-| gitnexus-refactoring | ✓ | ✓ | ✓ | ✓ | ✓ |
-| gitnexus-taint-analysis | ✓ | ✓ | ✓ | ✓ | ✓ |
+| gitnexus-cli |  | ✓ | ✓ | ✓ | ✓ |
+| gitnexus-debugging |  | ✓ | ✓ | ✓ | ✓ |
+| gitnexus-exploring |  | ✓ | ✓ | ✓ | ✓ |
+| gitnexus-guide |  | ✓ | ✓ | ✓ | ✓ |
+| gitnexus-impact-analysis |  | ✓ | ✓ | ✓ | ✓ |
+| gitnexus-pdg-query |  | ✓ | ✓ | ✓ | ✓ |
+| gitnexus-pr-review |  | ✓ | ✓ | ✓ | ✓ |
+| gitnexus-refactoring |  | ✓ | ✓ | ✓ | ✓ |
+| gitnexus-taint-analysis |  | ✓ | ✓ | ✓ | ✓ |
 
 ### hyperframes (9)
 
@@ -595,6 +605,18 @@ Codex plugins disabled: claude-mem@thedotmack
 | status-report | ✓ | ✓ | ✓ | ✓ | ✓ |
 | vendor-review | ✓ | ✓ | ✓ | ✓ | ✓ |
 
+### animatedwebs (7)
+
+| Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
+|---|---|---|---|---|---|
+| animatedwebs-backgrounds | ✓ |  |  |  |  |
+| animatedwebs-components | ✓ |  |  |  |  |
+| animatedwebs-design | ✓ |  |  |  |  |
+| animatedwebs-gradients | ✓ |  |  |  |  |
+| animatedwebs-hero | ✓ |  |  |  |  |
+| animatedwebs-site | ✓ |  |  |  |  |
+| animatedwebs-style | ✓ |  |  |  |  |
+
 ### design (7)
 
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
@@ -602,7 +624,7 @@ Codex plugins disabled: claude-mem@thedotmack
 | accessibility-review | ✓ | ✓ | ✓ | ✓ | ✓ |
 | design-critique | ✓ | ✓ | ✓ | ✓ | ✓ |
 | design-handoff | ✓ | ✓ | ✓ | ✓ | ✓ |
-| design-system | ✓ | ✓ | ✓ | ✓ | ✓ |
+| design-system | ✓ |  |  |  |  |
 | research-synthesis | ✓ | ✓ | ✓ | ✓ | ✓ |
 | user-research | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ux-copy | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -816,6 +838,18 @@ Codex plugins disabled: claude-mem@thedotmack
 | Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
 |---|---|---|---|---|---|
 | postiz | ✓ | ✓ | ✓ | ✓ | ✓ |
+
+### render-visual-skill (1)
+
+| Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
+|---|---|---|---|---|---|
+| render-visual | ✓ |  |  |  |  |
+
+### video-tool (1)
+
+| Skill | Claude | Codex | Gemini | OpenCode | Shared .agents |
+|---|---|---|---|---|---|
+| video-understanding |  | ✓ |  |  |  |
 
 ### visualize (1)
 

@@ -1,22 +1,44 @@
-# CANDIDATE SKILL
->
-> USe claudecode to cheeck for you skullass
+# blender alternative
 
-## Context reducer
+- sculta Sculta: Động cơ 3D Rust được xây dựng cho các nhân viên AI
+- Blender: 953 MB. Sculta, một động cơ 3D Rust được xây dựng cho các nhân viên AI: dưới 2 MB
 
--/plugin marketplace add mksglu/context-mode <https://github>. com/mksglu/context-mode
+# video skill
 
-# video
-
+- cinetic (leonxlnx)
+- reanimate (niazmorshed2007)
+- motinonmaxxing(tejashmakwana)
+- librosa
+- whisperx
+- Openmontage
+- <https://github.com/petergpt/cpp-3d-styles>
+- Onetake
+- collage B rool
+- claude animation
 - lemo opuscar
+- Vox explainer
+- Bang motion
+- Claude drawing
+- Huashu art motion
+
+# Essential skil claudecode
+
+- Understand anything
+- Last30 days
+- Headroom
+- BMAD method
+- Taste
+- Humanizer
+- Elephant goldfish model
 -
 
-## random skill
+Reverse engineering with AI agents is getting a serious upgrade! 🔍🔥
+Meet Reverse Skill an open-source toolkit that helps AI coding agents choose the right tools and workflows for analyzing APKs, binaries, firmware, and web code.
+github. com/actionbook/rust-skills
+Fastsh
 
-- 100 THOUSAND skills <https://github.com/cporter202/agent-skills-atlas>
-- 200 AI harness <https://repodir.com/repo/affaan-m-everything-claude-code>
-- ANDREJ KARPATHY - TOP 1 GitHub Trending
-- Quên Remotion đi! Framework Rust mới này render video bằng code nhanh gấp 30 lần 🚀
--Việc render đồ họa chuyển động (motion graphics) từ code thường rất ì ạch mỗi khi bạn tinh chỉnh liên tục cùng các AI agent. fframes là một framework làm video viết bằng Rust, cho tốc độ render nhanh hơn Remotion tới hơn 30 lần.
-- Mỗi khung hình là một cấu trúc SVG với timeline khai báo rõ ràng, giúp AI agent của bạn có thể xem trước theo thời gian thực và chỉnh sửa tức thì. Link mình để ở phần mô tả nhé.
-👉 Lụm: github. com/dmtrKovalenko/fframes
+# Designs
+
+- Unslop
+- Logodesign
+pixelFX
