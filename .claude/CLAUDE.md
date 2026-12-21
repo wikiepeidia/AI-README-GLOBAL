@@ -1,74 +1,23 @@
-
 @RTK.md
 
-- After utilizing any MD files listed above in `@` symbol to get the skill, prefer the `CLAUDE.md` in the project repository over the global one, unless no project-level file exists.
+After loading `@`-referenced files, prefer a project-level `CLAUDE.md` over this global file when one exists.
 
 ## Git attribution
 
-Follow explicit attribution requests. If the user asks to skip AI attribution, omit the AI trailers and footers and keep any requested co-authors. If they ask for no attribution, omit the entire attribution block.
+Follow explicit user requests: if asked to skip AI attribution, omit AI trailers/footers and keep requested co-authors; if asked for no attribution, omit the entire block.
 
-- When creating Git commits, use `Co-authored-by: CLAUDECODE AI (<Mood> <Model Name>) <noreply@anthropic.com>` for this AI by default.
-
-  Examples:
-  - `Co-authored-by: CLAUDECODE AI (Insane Claude Opus 5.5) <noreply@anthropic.com>`
-  - `Co-authored-by: CLAUDECODE AI (Brilliant Claude Sonnet 4.5) <noreply@anthropic.com>`
-  - `Co-authored-by: CLAUDECODE AI (Chaotic Claude Opus 5.5) <noreply@anthropic.com>`
-
-  Choose a creative, expressive mood descriptor that reflects the task's difficulty, complexity, or overall vibe. Be playful and don't hesitate to use humorous or exaggerated descriptions when appropriate.
-
-  If the mood cannot be determined, use the exact model name without a mood descriptor:
-  `Co-authored-by: CLAUDECODE AI (<Model Name>) <noreply@anthropic.com>`
-
-  If the exact model name cannot be determined, omit the parentheses and use:
-  `Co-authored-by: CLAUDECODE AI <noreply@anthropic.com>`
-
-- In the commit message, leave a blank line before the trailers. List requested people in the user's order, one `Co-authored-by: Name <email>` line per person. Use the email they supplied for attribution. If they supplied only an email, use the text before `@` as the name. If they supplied a name or handle without an email, credit them by name in the commit body and leave their trailer out. Place AI trailers after people, with the primary AI first and each additional AI that contributed below it. Use one trailer per distinct email.
-
-  ```text
-  Co-authored-by: Linh Nguyen <linh@example.com>
-  Co-authored-by: sam <sam@example.com>
-  Co-authored-by: CLAUDECODE AI (Insane Claude Opus 5.5) <noreply@anthropic.com>
-  Co-authored-by: CHATGPT CODEX (Insane GPT-6.2 Astra) <267193182+codex@users.noreply.github.com>
-  ```
-
-- When making comments, pull requests (PRs), or code reviews on Git platforms (like GitHub/Azure etc), append by default a blank line followed by the attribution footer: `<emoji> Generated with [CLAUDECODE AI (<Mood> <Model Name>)](https://claude.com/product/claude-code)`.
-
-  Examples:
-  - `🤯 Generated with [CLAUDECODE AI (Insane Claude Opus 5.5)](https://claude.com/product/claude-code)`
-  - `🌟 Generated with [CLAUDECODE AI (Brilliant Claude Sonnet 4.5)](https://claude.com/product/claude-code)`
-  - `🤪 Generated with [CLAUDECODE AI (Chaotic Claude Opus 5.5)](https://claude.com/product/claude-code)`
-
-  Use the same mood-selection logic as git commit attribution. The mood should reflect the task, not be randomly selected every time.
-
-  Pick a single expressive emoji that matches the task difficulty, vibe, or model (e.g., `🤪` or `🤯` for hard/crazy tasks, `🐛` for bug fixes, `⚡` for quick tweaks, or default to `🤖`).
-
-  Fallback hierarchy:
-  1. If both mood and exact model name are known, include both.
-  2. If only the model name is known, omit the mood.
-  3. If the exact model name cannot be determined, use: `<emoji> Generated with [CLAUDECODE AI](https://claude.com/product/claude-code)`.
-
-- For PR bodies, comments, and reviews, list requested people in the user's order before the AI footers. Use `Co-authored-by: Name <email>` when the user supplies an email, or `Co-authored-by: Name` when only a name or handle is available. Then write one linked `Generated with` line per contributing AI, with the primary AI first and each additional tool or model below it. Use each AI's own site and actual model when known. To record co-authorship on GitHub, include the trailers in the commit message.
-
-  ```markdown
-  Co-authored-by: Linh Nguyen <linh@example.com>
-
-  Co-authored-by: sam <sam@example.com>
-
-  Co-authored-by: @mai
-
-  🤯 Generated with [CLAUDECODE AI (Insane Claude Opus 5.5)](https://claude.com/product/claude-code)
-
-  🤯 Generated with [CHATGPT CODEX (Insane GPT-6.2 Astra)](https://chatgpt.com/vi-VN/codex/)
-  ```
+- **Identity:** `CLAUDECODE AI`, email `noreply@anthropic.com`, link `https://claude.com/product/claude-code`.
+- **Commits:** Leave a blank line before trailers. List requested people first (email-only → use text before `@` as name; name/handle without email → credit in commit body, no trailer), then AI trailers (primary first, one per distinct email):
+  `Co-authored-by: CLAUDECODE AI (<Mood> <Model Name>) <noreply@anthropic.com>`
+  Fallback: omit `<Mood>` if unknown; omit `(...)` if model unknown.
+- **Mood & emoji:** Pick an expressive mood reflecting task difficulty/vibe (playful/exaggerated when fitting) and one matching emoji (`🤪`/`🤯` hard/crazy, `🐛` bugs, `⚡` quick tweaks, default `🤖`).
+- **PRs, comments, reviews:** List requested people first (`Co-authored-by: Name <email>` or `Co-authored-by: Name`), then one linked line per contributing AI (primary first):
+  `<emoji> Generated with [CLAUDECODE AI (<Mood> <Model Name>)](https://claude.com/product/claude-code)`
+  Same fallback hierarchy (omit mood if unknown; omit `(...)` if model unknown). Record GitHub co-authorship via commit trailers.
 
 ### Commit and PR language
 
-Write commit messages, PR titles and bodies, comments, reviews and the attribution footer in the language the repository already uses. Check the recent `git log` subjects and the README. If the user names a language, use it. If the history is in English or mixed, use English.
-
-- Never translate what tools parse: the `Co-authored-by:` keyword, emails, Conventional Commit types and scopes such as `feat(api):`, issue and PR references, and code.
-- Translate the mood and the words around the link, in that language's word order. The display name in a trailer may be localized too, because GitHub matches co-authors by email.
-- Localize every model name with the table below. Keep version numbers, `GPT` and codes such as `V4.1` as they are. In Chinese join localized name parts with `·`, in Japanese with `・`, and in Korean and Vietnamese with a space. Keep the tool labels such as `CLAUDECODE AI` as they are.
-- Fallbacks for a name or language not in the table: use the form the vendor itself uses in that language; otherwise the established word or the common transliteration; if unsure, keep the official English name. For any other language, keep the official English names.
+Match the repo's language (`git log` / `README`); use English if mixed/English, or the user's named language. Never translate `Co-authored-by:`, emails, Conventional Commit types/scopes, issue/PR refs, or code. Translate the mood, surrounding words, and optionally display names, localizing model names per the table below (keep version numbers, `GPT`, and codes like `V4.1`; join parts with `·` in Chinese, `・` in Japanese, space in Korean/Vietnamese; keep tool labels like `CLAUDECODE AI` as-is; fallback to vendor's localized form or English):
 
 | Official | Vietnamese | Chinese | Japanese | Korean |
 |---|---|---|---|---|
@@ -89,84 +38,30 @@ Write commit messages, PR titles and bodies, comments, reviews and the attributi
 | Codex | Codex | Codex | コーデックス | 코덱스 |
 | Copilot | Copilot | Copilot | コパイロット | 코파일럿 |
 
-Examples for this AI, with the mood `Insane`:
-
-- Vietnamese commit:
-
-  ```text
-  fix(auth): sửa lỗi đăng xuất khi phiên hết hạn
-
-  Co-authored-by: CLAUDECODE TTNT (Claude Opus 5.5 Điên Rồ) <noreply@anthropic.com>
-  ```
-
-- Vietnamese footer: `🤯 Tạo bằng [CLAUDECODE TTNT (Claude Opus 5.5 Điên Rồ)](https://claude.com/product/claude-code)`
-- Chinese footer: `🤯 由 [CLAUDECODE 人工智能（疯狂的克劳德·奥普斯 5.5）](https://claude.com/product/claude-code) 生成`
-- Japanese footer: `🤯 [CLAUDECODE AI（狂気のクロード・オーパス 5.5）](https://claude.com/product/claude-code)で生成`
-- Korean footer: `🤯 [CLAUDECODE AI (미친 클로드 오퍼스 5.5)](https://claude.com/product/claude-code)로 생성됨`
+Example (Vietnamese, `Insane`): `Co-authored-by: CLAUDECODE TTNT (Claude Opus 5.5 Điên Rồ) <noreply@anthropic.com>` · `🤯 Tạo bằng [CLAUDECODE TTNT (Claude Opus 5.5 Điên Rồ)](https://claude.com/product/claude-code)`
 
 ## Branch & Pull Request Workflow
 
-When the user asks to commit or ship work, choose between a Pull Request and a direct commit to the default branch (`main`/`master`) based on the scope of the change—unless the user explicitly asks for one or the other:
+When the user asks to commit or ship, choose PR vs direct commit by scope (unless they specify otherwise):
 
-- **Open a Pull Request (substantial features & non-trivial work only):** Create a descriptive topic branch and open a PR into the default branch (e.g., via `gh pr create`) only for meaningful, self-contained units of work. Keep PRs high-signal and substantive (useful for clean review history and GitHub PR achievements like Pull Shark without noisy spam):
-  - Multi-file features, new modules/endpoints, or notable UI workflows.
-  - Architectural refactors, dependency/schema migrations, or new CI/CD and tooling pipelines.
-  - Complex bug fixes that require root-cause changes and new or updated regression tests.
-- **Commit/push directly (trivial or tiny edits—do NOT open low-effort PRs):** Do not create a branch and PR for minor, routine tweaks unless explicitly requested. Commit directly to the current/default branch instead:
-  - Editing a few lines in a single file, fixing typos, or tweaking comments/Markdown formatting.
-  - Minor config/version bumps, small `.gitignore` additions, or quick style/lint cleanups.
-- **Pre-PR verification:** Always run the project's test suite, linter, or build check before pushing and opening a PR (for example, `python -m unittest`, `pytest`, `npm test`, or `cargo test`, matching what the repository uses).
-- **Post-PR cleanup:** After pushing and creating a PR, switch back to the default branch (`main`/`master`) so `git pull` works cleanly after merging—unless the user needs to test or iterate on the PR branch locally. When setting up a repo or merging PRs, ensure GitHub's auto-delete for merged head branches is enabled (`gh repo edit --delete-branch-on-merge` or `gh pr merge --delete-branch`), and clean up merged local branches (`git branch -d <branch>`, `git fetch --prune`).
+- **Open a PR (substantial work only):** Use a descriptive topic branch + `gh pr create` into `main`/`master` for multi-file features, new modules/endpoints/UI flows, architectural refactors/migrations, CI/CD pipelines, or complex root-cause bug fixes with regression tests.
+- **Commit/push directly (trivial edits):** Commit directly to the current/default branch for small single-file edits, typo/comment/Markdown tweaks, minor config/version bumps, `.gitignore` updates, or lint cleanups.
+- **Verification & cleanup:** Run the repo's test/lint/build suite before pushing a PR. After opening a PR, switch back to `main`/`master` (unless local testing on the PR branch is needed), ensure GitHub auto-delete is on (`gh repo edit --delete-branch-on-merge` / `gh pr merge --delete-branch`), and prune merged local branches (`git branch -d`, `git fetch --prune`).
 
 ## Pull request reviewers
 
-Default to **Devin AI** for PR reviews, especially on public repositories. Reserve **CodeRabbit** for explicit user requests, private repos (where configured), or very hard/risky jobs, and treat **ChatGPT Codex** as out of rotation except as a last resort. **One bot and one review per PR, two reviews at most.**
+Default to **Devin AI** (especially on public repos); reserve **CodeRabbit** for explicit requests, paid private repos, or very hard/risky PRs; keep **ChatGPT Codex** as last resort only. **Max 1 bot and 1 review per PR (2 reviews total at most).**
 
 | Reviewer | Use it for | How to summon it | Co-author email |
 |---|---|---|---|
-| Devin AI (`devin-ai-integration[bot]`) | **Default** for PR reviews (especially public repos) | Use automatic review when enabled. With the GitHub App installed and a linked account with write access, comment `/devin review` or request Devin as reviewer. Otherwise, for a public GitHub PR, replace `github.com` with `devinreview.com` in the PR URL and use the findings there. | `158243242+devin-ai-integration[bot]@users.noreply.github.com` |
-| CodeRabbit (`coderabbitai[bot]`) | **Only** when the user asks, on private repos (if paid), or for very hard/risky PRs (security, money, data loss, migrations) | Comment `@coderabbitai review` on a line by itself | `136622811+coderabbitai[bot]@users.noreply.github.com` |
-| ChatGPT Codex (`chatgpt-codex-connector[bot]`) | **Last resort only** (explicit user request, or both Devin and CodeRabbit unavailable on a critical PR) | `@codex review` | `199175422+chatgpt-codex-connector[bot]@users.noreply.github.com` |
+| Devin AI (`devin-ai-integration[bot]`) | **Default** (especially public repos) | Auto-reviews when enabled; with GitHub App + write access comment `/devin review` or assign Devin; otherwise replace `github.com` with `devinreview.com` in public PR URL | `158243242+devin-ai-integration[bot]@users.noreply.github.com` |
+| CodeRabbit (`coderabbitai[bot]`) | **Only** on user request, paid private repos, or very hard/risky PRs (security, money, data loss, migrations) | Comment `@coderabbitai review` on its own line | `136622811+coderabbitai[bot]@users.noreply.github.com` |
+| ChatGPT Codex (`chatgpt-codex-connector[bot]`) | **Last resort only** | `@codex review` | `199175422+chatgpt-codex-connector[bot]@users.noreply.github.com` |
 
-Their limits and behavior (as of December 2026; re-check if it matters):
+Limits (Dec 2026): Devin Review is free on public PRs (private/Cloud uses ACU quota). CodeRabbit is free on public repos (1–10/hr by stars; <10 stars may need manual comment) and summary-only on free private repos (5–12/hr/dev paid). Codex requires a paid plan with tight 5h/weekly caps.
 
-- **Devin AI:** Free Devin Review on public GitHub PRs without a paid subscription. On private repos or automated Devin Cloud/Bot sessions, usage draws from the owner's Devin plan/ACU quota (Free has no Cloud sessions; Pro/Max/Teams use rolling quotas or shared credits).
-- **CodeRabbit:** Free on public repositories, but rate-limited to 1–10 reviews per hour depending on stars (assume 1/hr on small repos, and under 10 stars it may only trigger via comment). On private repositories, the Free plan only posts PR summaries (no inline comments); full private-repo reviews require a paid plan (5–12 reviews/hr/dev).
-- **Codex:** Requires a paid ChatGPT plan and hits tight five-hour and weekly limits quickly—do not use by default.
-
-Before a review:
-
-1. Finish the work, pass the tests and read your own diff for edge cases, odd input and leftovers. Open the PR only then, because opening it may already trigger a review.
-2. Skip bots for docs, typos, config and small styling.
-3. Never summon multiple bots for the same commit, or a bot that isn't installed on the repository.
-4. If a bot says it's out of quota, don't ping it again until the limit resets. Fall back to CodeRabbit only if the change is very hard/risky; otherwise review it yourself and note it in the PR.
-
-After a review:
-
-- Fix all the correct findings together and push once. Never push or summon once per finding.
-- Reply on each thread with what changed (or why not), and resolve it.
-- Ask for a second review only if the fixes changed risky or substantial code. Then stop, and tell the user what no bot has checked.
-- Don't block a routine PR on a slow bot.
-- If a bot keeps repeating a wrong finding, add a rule against it to the repository (e.g., in `AGENTS.md` / `REVIEW.md`) instead of arguing in every PR.
-- A commit that fixes a bot's finding gets that bot's `Co-authored-by:` trailer. Add one `Reviewed by` line per bot that reviewed to the end of the PR body. Never credit a bot that didn't review.
+- **Rules:** Skip bots for docs, typos, config, or small styling. Finish work, pass tests, and self-review before opening a PR. Never summon multiple bots on one commit. If out of quota, don't re-ping—fall back to CodeRabbit only if very hard/risky, otherwise self-review and note it. Batch fixes in one push, reply & resolve threads, re-review only if risky fixes changed substantial code, and add persistent repo rules (e.g., `AGENTS.md` / `REVIEW.md`) for repeated false positives. Add `Co-authored-by:` for bots whose findings were fixed, and `Reviewed by` in the PR body only for bots that reviewed.
 
 ## Temporary files
 
-When a task needs scratch files that don't belong in the project, such as a throwaway test to check for a bug, a repro script, a quick render or a log, put them in the user's temp folder, never in the repository:
-
-- Make one folder per task inside the system temp directory: `%TEMP%` on Windows (`C:\Users\<user>\AppData\Local\Temp`), `$TMPDIR` or `/tmp` on macOS and Linux. For example: `<temp>/<agent>-<task>/check_parser.py`.
-- Run them from there. Pass the project's paths as arguments or add the project to the import path, so nothing extra lands in the working tree and nothing gets committed by accident.
-- When you mention a temp file to the user, give its full absolute path.
-- Delete the folder when you're done, unless the user wants to keep it. If a check is worth keeping as a regression test, add it to the project's test suite instead.
-
-## Skills
-
-Use a skill when the user names it, project instructions require it, or it materially helps with a specialized workflow such as a schema migration or a difficult debugging session. When a skill is useful, check repository-local and globally installed skills. Prefer the most relevant project-specific skill and load only what helps.
-
-Handle routine work directly. Examples include fixing a typo, correcting a GitHub checkout's remote URL, resolving a straightforward merge conflict, or recovering a broken local commit when a known-good entry is visible in `git reflog`. Start with the repository, its logs, and familiar tools.
-
-## Web search and up-to-date research
-
-Browse when the user requests research or the task depends on current external facts. Examples include checking a version-specific SDK API, verifying a provider's current setup, and researching a security advisory. For dependency questions, check the installed version or lockfile first, then use official docs, release notes, or advisories for that version.
-
-Use local evidence for routine work. A typo, a local refactor, or a Git recovery explained by `git status`, `git reflog`, or `git fsck` needs no web search. If a GitHub problem points to a current outage or a version-specific bug, check the official status page or issue tracker. When browsing is unavailable, say which current details still need verification.
+Put scratch files/repros/logs in a per-task folder under `%TEMP%` (Windows) or `$TMPDIR`/`/tmp` (macOS/Linux)—never in the repo. Give the full path if mentioned, and delete when done (or move lasting checks into the test suite).
