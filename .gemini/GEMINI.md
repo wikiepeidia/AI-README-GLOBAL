@@ -128,7 +128,7 @@ Default to **Devin AI** for PR reviews, especially on public repositories. Reser
 
 | Reviewer | Use it for | How to summon it | Co-author email |
 |---|---|---|---|
-| Devin AI (`devin-ai-integration[bot]`) | **Default** for PR reviews (especially public repos) | Reviews automatically when enabled, or comment `/devin review` (or assign Devin as reviewer) | `158243242+devin-ai-integration[bot]@users.noreply.github.com` |
+| Devin AI (`devin-ai-integration[bot]`) | **Default** for PR reviews (especially public repos) | Use automatic review when enabled. With the GitHub App installed and a linked account with write access, comment `/devin review` or request Devin as reviewer. Otherwise, for a public GitHub PR, replace `github.com` with `devinreview.com` in the PR URL and use the findings there. | `158243242+devin-ai-integration[bot]@users.noreply.github.com` |
 | CodeRabbit (`coderabbitai[bot]`) | **Only** when the user asks, on private repos (if paid), or for very hard/risky PRs (security, money, data loss, migrations) | Comment `@coderabbitai review` on a line by itself | `136622811+coderabbitai[bot]@users.noreply.github.com` |
 | ChatGPT Codex (`chatgpt-codex-connector[bot]`) | **Last resort only** (explicit user request, or both Devin and CodeRabbit unavailable on a critical PR) | `@codex review` | `199175422+chatgpt-codex-connector[bot]@users.noreply.github.com` |
 
