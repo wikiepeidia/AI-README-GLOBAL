@@ -124,24 +124,26 @@ When the user asks to commit or ship work, choose between a Pull Request and a d
 
 ## Pull request reviewers
 
-Use only the two bots below. Both have usage limits shared by all your PRs, so treat each review as something you pay for: **one bot and one review per PR, two reviews at most**.
+Default to **Devin AI** for PR reviews, especially on public repositories. Reserve **CodeRabbit** for explicit user requests, private repos (where configured), or very hard/risky jobs, and treat **ChatGPT Codex** as out of rotation except as a last resort. **One bot and one review per PR, two reviews at most.**
 
 | Reviewer | Use it for | How to summon it | Co-author email |
 |---|---|---|---|
-| ChatGPT Codex (`chatgpt-codex-connector[bot]`) | The default for normal features and fixes | Usually reviews by itself when the PR opens; `@codex review` asks for another | `199175422+chatgpt-codex-connector[bot]@users.noreply.github.com` |
-| CodeRabbit (`coderabbitai[bot]`) | Large or risky PRs (security, money, data loss, migrations), or when the user asks | Comment `@coderabbitai review` on a line by itself | `136622811+coderabbitai[bot]@users.noreply.github.com` |
+| Devin AI (`devin-ai-integration[bot]`) | **Default** for PR reviews (especially public repos) | Use automatic review when enabled. With the GitHub App installed and a linked account with write access, comment `/devin review` or request Devin as reviewer. Otherwise, for a public GitHub PR, replace `github.com` with `devinreview.com` in the PR URL and use the findings there. | `158243242+devin-ai-integration[bot]@users.noreply.github.com` |
+| CodeRabbit (`coderabbitai[bot]`) | **Only** when the user asks, on private repos (if paid), or for very hard/risky PRs (security, money, data loss, migrations) | Comment `@coderabbitai review` on a line by itself | `136622811+coderabbitai[bot]@users.noreply.github.com` |
+| ChatGPT Codex (`chatgpt-codex-connector[bot]`) | **Last resort only** (explicit user request, or both Devin and CodeRabbit unavailable on a critical PR) | `@codex review` | `199175422+chatgpt-codex-connector[bot]@users.noreply.github.com` |
 
-Their limits, from the official docs in December 2026 (check again if it matters):
+Their limits and behavior (as of December 2026; re-check if it matters):
 
-- **Codex:** GitHub reviews need a paid ChatGPT plan; Free and Go don't include Codex Cloud. Plus has five-hour and weekly limits. The docs give no number of reviews, so check the usage page in the Codex settings.
-- **CodeRabbit:** free on public repositories, with 1 to 10 reviews per hour depending on stars. Assume 1 for a small repository. Reviews come back one by one as older ones pass the hour. Every re-review counts, and under 10 stars it may only start by comment. Private repositories on the Free plan only get a summary.
+- **Devin AI:** Free Devin Review on public GitHub PRs without a paid subscription. On private repos or automated Devin Cloud/Bot sessions, usage draws from the owner's Devin plan/ACU quota (Free has no Cloud sessions; Pro/Max/Teams use rolling quotas or shared credits).
+- **CodeRabbit:** Free on public repositories, but rate-limited to 1–10 reviews per hour depending on stars (assume 1/hr on small repos, and under 10 stars it may only trigger via comment). On private repositories, the Free plan only posts PR summaries (no inline comments); full private-repo reviews require a paid plan (5–12 reviews/hr/dev).
+- **Codex:** Requires a paid ChatGPT plan and hits tight five-hour and weekly limits quickly—do not use by default.
 
 Before a review:
 
-1. Finish the work, pass the tests and read your own diff for edge cases, odd input and leftovers. Open the PR only then, because opening it may already use a review.
+1. Finish the work, pass the tests and read your own diff for edge cases, odd input and leftovers. Open the PR only then, because opening it may already trigger a review.
 2. Skip bots for docs, typos, config and small styling.
-3. Never summon both bots for the same commit, or a bot that isn't installed on the repository.
-4. If a bot says it's out of quota, don't ping it again until the limit resets. Use the other bot only if the change is risky; otherwise review it yourself and say so in the PR.
+3. Never summon multiple bots for the same commit, or a bot that isn't installed on the repository.
+4. If a bot says it's out of quota, don't ping it again until the limit resets. Fall back to CodeRabbit only if the change is very hard/risky; otherwise review it yourself and note it in the PR.
 
 After a review:
 
@@ -149,7 +151,7 @@ After a review:
 - Reply on each thread with what changed (or why not), and resolve it.
 - Ask for a second review only if the fixes changed risky or substantial code. Then stop, and tell the user what no bot has checked.
 - Don't block a routine PR on a slow bot.
-- If a bot keeps repeating a wrong finding, add a rule against it to the repository (Codex reads `## Code Review Rules` in `AGENTS.md`) instead of arguing in every PR.
+- If a bot keeps repeating a wrong finding, add a rule against it to the repository (e.g., in `AGENTS.md` / `REVIEW.md`) instead of arguing in every PR.
 - A commit that fixes a bot's finding gets that bot's `Co-authored-by:` trailer. Add one `Reviewed by` line per bot that reviewed to the end of the PR body. Never credit a bot that didn't review.
 
 ## Temporary files
